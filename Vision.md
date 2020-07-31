@@ -7,7 +7,10 @@ Although I never played any real table top, I did read that a lot of campaigns s
 * Druids get Greater Wildshape
 * Paladins and Rangers get their third level spells.
 * etc.
+
 As you can see, a lot of classes gain a lot at their 12th level. I also think having this type of cap will encourage players (and they have!) to create fun, unique builds. Another source of inspiration is from games such as Baldur's Gate, Icewind Dale, and even the original Neverwinter Nights as they also tend to be fairly low level. Myself, I'd really like to capture the feel of the low levels from the Infinity Engine cRPGs. Did I mention that there's not really a low level action server that's doesn't require roleplay?
+
+
 Also, I believe that pure classes can do well with this type of level cap, so it can accommodate new players or "weird" builds that won't do well in a level 40 environment.
 
 Please keep these in mind when contributing.
