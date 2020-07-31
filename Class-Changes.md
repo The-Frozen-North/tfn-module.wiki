@@ -1,3 +1,7 @@
+## Rangers and Druids
+
+* Having at least one class in either ranger or druid will reduce the chance of a resting ambush. This is also applied party wide.
+
 ## Monks
 
 * Quarterstaves and shurikens now count as monk weapons alongside kamas.
