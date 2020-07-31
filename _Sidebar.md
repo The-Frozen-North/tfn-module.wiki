@@ -1,3 +1,3 @@
-**Player's Guide**
+### **Player's Guide**
 
-**Builder's Guide (TODO)**
+### **Builder's Guide (TODO)**
