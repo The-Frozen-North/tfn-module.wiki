@@ -1,3 +1,12 @@
+## Treasure
+* Items are capped at +3 (without the exception of a few item types). Finding such items are rare and valuable.
+* No items give immunity. In it's place they will give saving throws. As an example, the Golden Circlet will give saving throws against mind-affecting spells instead of immunity to mind spells.
+* No permanent "Haste" items or items with "True Seeing", "Freedom of Movement", etc.
+
+## Rarity
+* Some item types are more common than the other. As an example, a scimitar will be more rarer to find than a bastard sword, long sword, or battleaxe. Another example is full plate is much more rarer to find than say, leather armor.
+* Item types have adjusted cost multipliers. Example: a +3 great sword is much more valuable than a +3 club. On a different note, +3 scimitars simply do not exist as their cost goes over the level 12 requirement due to altered Item Level Requirement table. Specializing in a common weapon will be quite beneficial because you can find more of that item and often times, better versions.
+
 ## Personal Loot
 * Gold is distributed as evenly as possible to every player in the vicinity. Items are randomly distributed.
 * If the loot bag or treasure container is still there, that means not everyone has looted it yet. Be sure to check!
