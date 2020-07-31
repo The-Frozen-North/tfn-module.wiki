@@ -1,4 +1,4 @@
-# General
+## General
 
 * Area of effect spells do not stack. However, they may overlap if they are not placed on top of eachother.
 
