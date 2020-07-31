@@ -1,5 +1,9 @@
 ### Player's Guide
 
+* [Rules](https://github.com/b5635/the-frozen-north/wiki/Rules)
+
+* [New Players](https://github.com/b5635/the-frozen-north/wiki/New-Players)
+
 * [Class Changes](https://github.com/b5635/the-frozen-north/wiki/Class-Changes)
 
 * [Spell Changes](https://github.com/b5635/the-frozen-north/wiki/Spell-Changes)
