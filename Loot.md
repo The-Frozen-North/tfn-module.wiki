@@ -6,7 +6,7 @@
 
 ## Rarity
 * Some item types are more common than the other. As an example, a scimitar will be more rarer to find than a bastard sword, long sword, or battleaxe. Another example is full plate is much more rarer to find than say, leather armor or even chainmail.
-* Item types have adjusted cost multipliers. Example: a +3 great sword is much more valuable than a +3 club. On a different note, +3 scimitars simply do not exist as their cost goes over the level 12 requirement due to altered Item Level Requirement table. Specializing in a common weapon will be quite beneficial because you can find more of that item and often times, better versions.
+* Item types have adjusted cost multipliers. Example: a +3 great sword is much more valuable than a +3 club. On a different note, +3 scimitars simply do not exist as their cost goes over the level 12 requirement due to an altered Item Level Requirement table. Specializing in a common weapon will be quite beneficial because you can find more of that item and often times, better versions.
 
 ## Personal Loot
 * Gold is distributed as evenly as possible to every player in the vicinity. Items are randomly distributed.
