@@ -26,16 +26,6 @@
 * You will be automatically revived if there are no enemies, no combat, and if there is a friendly person nearby, be it a player, henchman, or even a guard. This is similar to NWN 2. Only a complete party wipe means no recovery. Therefore, it is a good idea to team up!
 * A final option is respawning at the nearest Temple of Tyr.
 
-## Loot
-* Gold is distributed as evenly as possible to every player in the vicinity. Items are randomly distributed.
-* If the loot bag or treasure container is still there, that means not everyone has looted it yet. Be sure to check!
-
-
-## Pickpocketing
-* All humanoid creatures can be pickpocketed. They do not drop on death, so pickpocketing them is definitely a bonus. 
-* Be careful of pickpocketing guards and civilians, as they will turn hostile! If you are caught, try to escape and enter a different area. It is likely they will forget about your recent crime.
-* Players are immune to being pickpocketed.
-
 ## Horses
 * Horse summoning stones can be bought at a stables outside of Neverwinter, providing quick travel.
 * Horses cannot be summoned in combat, and the following cannot be used while mounted: traps, lockpicking, stealth, and pickpocketing.
