@@ -2,6 +2,7 @@
 * Items are capped at +3 (without the exception of a few item types). Finding such items are rare and valuable.
 * No items give immunity. In it's place they will give saving throws. As an example, the Golden Circlet will give saving throws against mind-affecting spells instead of immunity to mind spells.
 * No permanent "Haste" items or items with "True Seeing", "Freedom of Movement", etc.
+* Unique loot (over 600+). Most loot is handpicked and ported from cRPG classics such as Baldur's Gate, Icewind Dale, other Neverwinter Nights modules/campaigns, and etc. Expect to find something like Taralash or Carsomyr in the treasure tables!
 
 ## Rarity
 * Some item types are more common than the other. As an example, a scimitar will be more rarer to find than a bastard sword, long sword, or battleaxe. Another example is full plate is much more rarer to find than say, leather armor.
