@@ -29,3 +29,6 @@
 ## Horses
 * Horse summoning stones can be bought at a stables outside of Neverwinter, providing quick travel.
 * Horses cannot be summoned in combat, and the following cannot be used while mounted: traps, lockpicking, stealth, and pickpocketing.
+* Mounted Combat is required to attack while mounted.
+* Additionally, Mounted Archery is required to use range attacks while mounted.
+* Whenever you take damage while mounted, you must make a ride check vs. 10 + damage/3 or be knocked down for one round.
