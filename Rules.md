@@ -2,6 +2,6 @@ There aren't a lot of rules, nor do I want there to be. All I ask for if you pla
 
 1. No griefing or trolling.
 2. No forcing of other players to roleplay.
-3. No erotic or sexual content.
+3. No erotic, sexual, or obscene content.
 4. No PvP without consent.
 5. No exploiting or hacks. 
