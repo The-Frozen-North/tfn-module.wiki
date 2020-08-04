@@ -12,4 +12,6 @@
 
 ### Builder's Guide (TODO)
 
+* [License](https://github.com/b5635/the-frozen-north/wiki/License)
+
 * [Vision](https://github.com/b5635/the-frozen-north/wiki/Vision)
