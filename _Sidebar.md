@@ -2,7 +2,7 @@
 
 * [Rules](https://github.com/b5635/the-frozen-north/wiki/Rules)
 
-* [New Players](https://github.com/b5635/the-frozen-north/wiki/New-Players)
+* [New Players and Useful Information](https://github.com/b5635/the-frozen-north/wiki/New-Players)
 
 * [Loot](https://github.com/b5635/the-frozen-north/wiki/Loot)
 
