@@ -1,3 +1,5 @@
+There aren't a lot of rules, nor do I want there to be. All I ask for if you play on the server is to be a decent human being. Therefore:
+
 1. No griefing or trolling.
 2. No forcing of other players to roleplay.
 3. No erotic or sexual content.
