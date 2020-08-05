@@ -13,7 +13,7 @@
 
 ## Resting Encounters
 * Resting in a dangerous area has a chance to cause an ambush. Having a level in ranger or being partied with one will reduce this chance.
-* Rests are linked, so it is not possible to cause multiple ambushes when more than one players are resting nearby.
+* Rests are linked, so it is not possible to cause multiple ambushes when more than one player is resting nearby.
 
 ## Merchants
 * Certain districts have different kinds of merchants.
