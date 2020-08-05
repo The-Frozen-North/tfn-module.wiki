@@ -14,4 +14,6 @@
 
 * [License](https://github.com/b5635/the-frozen-north/wiki/License)
 
+* [Running the Server](https://github.com/b5635/the-frozen-north/wiki/Running-the-Server)
+
 * [Vision](https://github.com/b5635/the-frozen-north/wiki/Vision)
