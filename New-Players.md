@@ -11,7 +11,7 @@
 * Having at least one level in your favored class will grant bonus XP. Alternatively for humans and half-elves, being dual or multi-classed applies an XP bonus.
 
 ## Henchman
-* Henchman can be recruited in the Trade of Blades in exchange for some of the loot and gold.
+* Henchman can be recruited for free in the Trade of Blades in exchange for some of the loot and gold.
 * They can be quite useful in overcoming difficult encounters, and there is no limit to how many you can have at once. However, recruiting more than one will require a persuade check, with increasing difficulty based on how many you have.
 
 ## Militia Recruits
