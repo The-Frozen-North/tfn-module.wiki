@@ -12,11 +12,14 @@
 * Having at least one level in your favored class will grant bonus XP. Alternatively for humans and half-elves, being dual or multi-classed applies an XP bonus.
 
 ## Henchman
+![](https://i.imgur.com/cbCivl7.png)
 * Henchman can be recruited for free in the Trade of Blades in exchange for some of the loot and gold.
 * They can be quite useful in overcoming difficult encounters, and there is no limit to how many you can have at once. However, recruiting more than one will require a persuade check, with increasing difficulty based on how many you have.
 
 ## Militia Recruits
+![](https://i.imgur.com/ypprd7s.png)
 * Militia can join you after you have finished the academy, free of charge. If you are having difficulty in a quest, it can be wise to take advantage of the militia.
+* Note that unlike henchman, they will not decrease your loot. However, they will still detract from XP gained.
 * Recruiting more than one militia recruit will require a persuasion check, with increasing difficulty based off the amount you currently have.
 
 ## Resting Encounters
@@ -30,6 +33,7 @@
 * Buying and selling items are affected by both your charisma score and your appraisal skill.
 
 ## Death and Revival
+![](https://i.imgur.com/x4nNLfX.png)
 * Dying results in an instant loss of XP and Gold. You will never lose XP below your current level.
 * You will be automatically revived if there are no enemies, no combat, and if there is a friendly person nearby, be it a player, henchman, or even a guard. This is similar to NWN 2. Only a complete party wipe means no recovery. Therefore, it is a good idea to team up!
 * A final option is respawning at the nearest Temple of Tyr.
