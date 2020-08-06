@@ -1,4 +1,5 @@
 ## Treasure
+![](https://i.imgur.com/tc99Apm.png)
 * Items are capped at +3 (without the exception of a few item types). Finding such items are rare and valuable.
 * No items give immunity. In it's place they will give saving throws. As an example, the Golden Circlet will give saving throws against mind-affecting spells instead of immunity to mind spells.
 * No permanent "Haste" items or items with "True Seeing", "Freedom of Movement", etc.
