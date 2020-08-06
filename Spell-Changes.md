@@ -5,7 +5,7 @@
 
 ## Invisibility
 * Invisibility spells now last in rounds and have a diminishing return, capped at 25%. This is cleared on rest. 
-* The concealment from improved invisibility will still last in turns and will always apply. 
+* The concealment from improved invisibility will still last in turns and is always applied 
 * Invisibility sphere ignores this rule, but only lasts 1 round for every 3 caster levels.
 
 ## Knock
