@@ -8,7 +8,7 @@
 * The concealment from improved invisibility will still last in turns and will always apply. 
 * Invisibility sphere ignores this rule, but only lasts 1 round for every 3 caster levels.
 
-##Knock
+## Knock
 Ability Mod + Spell Level + Spell Focus + d20 vs Unlock DC.
 
 ## Find Traps
