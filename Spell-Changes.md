@@ -9,8 +9,8 @@
 * Invisibility sphere ignores this rule, but only lasts 1 round for every 3 caster levels.
 
 ## Knock
-* Ability Mod + Spell Level + Spell Focus + d20 vs Unlock DC.
+* Ability Modifier + Spell Level + Spell Focus + d20 vs Unlock DC.
 
 ## Find Traps
-* Ability Mod + Spell Level + Spell Focus + d20 vs Disarm DC.
+* Ability Modifier + Spell Level + Spell Focus + d20 vs Disarm DC.
 * Traps will always be shown, regardless of a successful disarm check.
