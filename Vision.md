@@ -18,7 +18,7 @@ As you can see, a lot of classes gain a lot at their 12th level. I also think ha
 
 I've also been heavily inspired for the "RP" sense it made. Check out this [reddit comment](https://www.reddit.com/r/neverwinternights/comments/i1yipr/pw_action_servers_with_good_curve/g04awb3?utm_source=share&utm_medium=web2x) for my thoughts on it, and the [tiers of play](https://www.reddit.com/r/mattcolville/comments/8gs43k/the_tiers_of_play_in_dd_5e/).
 
-According to a comment on reddit, someone on EN World broke 3/3.5 down into quartiles like so:
+According to that comment on reddit, someone on EN World broke 3/3.5 down into quartiles like so:
 
 - Levels 1-5: Gritty fantasy
 - Levels 6-10: Heroic fantasy
