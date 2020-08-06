@@ -17,3 +17,12 @@ Although I never played any real table top, I did read that a lot of campaigns s
 As you can see, a lot of classes gain a lot at their 12th level. I also think having this type of cap will encourage players (and they have!) to create fun, unique builds. Another source of inspiration is from games such as Baldur's Gate, Icewind Dale, and even the original Neverwinter Nights as they also tend to be fairly low level. Myself, I'd really like to capture the feel of the low levels from the Infinity Engine cRPGs. Did I mention that there's not really a low level action server that's doesn't require roleplay?
 
 I've also been heavily inspired for the "RP" sense it made. Check out this [reddit comment](https://www.reddit.com/r/neverwinternights/comments/i1yipr/pw_action_servers_with_good_curve/g04awb3?utm_source=share&utm_medium=web2x) for my thoughts on it, and the [tiers of play](https://www.reddit.com/r/mattcolville/comments/8gs43k/the_tiers_of_play_in_dd_5e/).
+
+According to a comment on reddit, someone on EN World broke 3/3.5 down into quartiles like so:
+
+- Levels 1-5: Gritty fantasy
+- Levels 6-10: Heroic fantasy
+- Levels 11-15: Wuxia
+- Levels 16-20: Superheroes
+
+As you can see, we stop here at Wuxia (and sort of early as well for some reasons listed above), which literally means "martial heroes". To go any further, well you may as well be able to solo the Forgotten Realms at that point. We can keep the encounters and setting sensical here!
