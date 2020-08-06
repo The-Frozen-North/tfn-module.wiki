@@ -1,4 +1,5 @@
 ## Quests
+![](https://imgur.com/nmJYNGb)
 * There is a main quest. When you first enter, you should speak with Sedos, who will initiate you into the academy. You can get some training downstairs (free level up!), after which you should report back to Sedos and retrieve the remaining quests.
 * There are quite a few side-quests. If an NPC is named, it is likely they are a source of interest and may have a side-quest for you!
 
