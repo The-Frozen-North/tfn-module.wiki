@@ -2,6 +2,9 @@
 * There is a main quest. When you first enter, you should speak with Sedos, who will initiate you into the academy. You can get some training downstairs (free level up!), after which you should report back to Sedos and retrieve the remaining quests.
 * There are quite a few side-quests. If an NPC is named, it is likely they are a source of interest and may have a side-quest for you!
 
+## Item Rarity
+* Certain item types are more rare than the others. As an example, bows, longswords, greatswords, axes, etc. are the most common types of items, and you will find more good ones of that type than others, whereas item types such as scimitars, full-plate, and shurikens are one of more rarer types. So, it's a good idea to use focus or specialize on the more common item types.
+
 ## Experience Points
 * Summons, animal companions, and familiars do not affect XP.
 * XP percentage is increased/decreased based on your wisdom
