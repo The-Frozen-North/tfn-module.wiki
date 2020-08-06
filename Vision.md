@@ -28,4 +28,4 @@ According to that comment on reddit, someone on EN World broke 3/3.5 down into q
 - Levels 11-15: Wuxia
 - Levels 16-20: Superheroes
 
-As you can see, we stop here at Wuxia (and sort of early as well for some reasons listed above), which literally means "martial heroes". To go any further, well you may as well be able to solo the Forgotten Realms at that point. We can keep the encounters and setting more sensical here without giving goblins and orcs +10 axes and full-plate that's tougher than the regular palette dragons.
+We stop here at Wuxia (and sort of early as well for some reasons listed above), which literally means "martial heroes". To go any further, well you may as well be able to solo the Forgotten Realms at that point. We can keep the encounters and setting more sensical here without giving goblins and orcs +10 axes and full-plate that's tougher than the regular palette dragons.
