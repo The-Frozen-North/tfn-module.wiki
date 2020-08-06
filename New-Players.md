@@ -6,9 +6,10 @@
 ## Item Rarity
 * Certain item types are more rare than the others. As an example, bows, longswords, greatswords, axes, etc. are the most common types of items, and you will find more good ones of that type than others, whereas item types such as scimitars, full-plate, and shurikens are one of more rarer types. So, it's a good idea to use focus or specialize on the more common item types.
 
-## Experience Points
+## Experience
 * Summons, animal companions, and familiars do not affect XP.
-* XP percentage is increased/decreased based on your wisdom
+* XP percentage is increased/decreased based on your wisdom.
+* Multi-class XP penalties are disabled.
 * Having at least one level in your favored class will grant bonus XP. Alternatively for humans and half-elves, being dual or multi-classed applies an XP bonus.
 
 ## Henchman
