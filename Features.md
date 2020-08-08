@@ -41,6 +41,8 @@ Roleplay **isn't enforced**, though it is allowed and encouraged if you enjoy th
 ## Balanced and hand-picked Loot
 The loot in this server has been heavily balanced and modified. Now, a lot of servers use completely random items with affixes and prefixes. In fact, those servers tend to use it for all of their items. I do not believe in using that, and I think that is unoriginal and lazy, as all you get is an item without much meaning or story. I have faithfully re-created items from classics such Baldur's Gate, Planescape: Torment, and other cRPG classics with their matching description and flavor text.
 
+![](https://i.imgur.com/waBO28C.png)
+
 They have also been created and tweaked in mind with maintaining a balance in the server and making all classes be useful, so you won't get a Golden Circlet with mind-immunity, but one with improved saving throws vs. mind affecting spells. There's **over 600+** of these unique items.
 
 Since the server is balanced for level 12, the maximum enhancement bonus is +3 and has the goal of low magic. You will not encounter items with immunities here, nor item properties that can invalidate a class, such as permanent Haste, True Seeing, Improved Evasion, etc. I also do not believe in nerfing specific item types such as scimitars, rapiers, and scythes, which can be overpowered for a weaponmaster. Instead, I have opted to make them more rare and have versions/item properties that are not as good as say, a bastard sword or a club.
