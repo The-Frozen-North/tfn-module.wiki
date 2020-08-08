@@ -14,7 +14,7 @@ All skills and abilities should be useful in this server. Here are a few example
 * Pick pocket can be used on all NPCs and most humanoid creatures. Loot gained from pick pocket is a bonus, as they do not drop on death.
 
 ## Roleplay without the Encumbrance
-Roleplay isn't enforced, though it is allowed and encouraged if you enjoy that. If you like the mechanics of a roleplay server (low magic, low level cap) but do not enjoy being weighed down by all the rules, in-character requirements, or a lengthy application process, then this is definitely the server for you!
+Roleplay **isn't enforced**, though it is allowed and encouraged if you enjoy that. If you like the mechanics and feel of a roleplay server (low magic, low level cap) but do not enjoy being weighed down by all the rules, in-character requirements, or a lengthy application process, then this is definitely the server for you!
 
 ## Balanced and hand-picked Loot
 The loot in this server has been heavily balanced and modified. Now, a lot of servers use completely random items with affixes and prefixes. In fact, those servers tend to use it for all of their items. I do not believe in using that, and I think that is unoriginal and lazy, as all you get is an item without much meaning or story. I have faithfully re-created items from classics such Baldur's Gate, Planescape: Torment, and other cRPG classics with their matching description and flavor text.
