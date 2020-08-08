@@ -16,8 +16,8 @@ This server is very heavily inspired from a server in 1.69 called "3 Towns". The
 There is also a morale system, where injured or dying enemies can call for help, request healing, or even flee in terror as the battle goes in favor of their foes.
 
 ## Henchman but More
-![](https://i.imgur.com/NjvgCZn.png)
 Henchman are free to recruit. Unlike pretty much all servers that have henchman though, they have a few things to say and can banter/comment, making them more fleshed out.
+![](https://i.imgur.com/NjvgCZn.png)
 
 ## Abilities and Skills
 All skills and abilities should be useful in this server. Here are a few examples:
