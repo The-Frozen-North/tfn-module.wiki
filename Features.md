@@ -18,7 +18,7 @@ There is also a morale system, where injured or dying enemies can call for help,
 ## Henchman but More
 ![](https://i.imgur.com/NjvgCZn.png)
 
-Henchman are free to recruit. Unlike pretty much all servers that have henchman though, they have a few things to say and can banter/comment, making them more fleshed out.
+Henchman are free to recruit. Unlike pretty much all servers that have henchman though, they have a few things to say and can banter/comment, making them more fleshed out. These comments can be location specific or even based on their status, such as being in a safe town, a goblin cave, or under the effects of poison and disease. Most of these are voiced.
 
 ## Abilities and Skills
 All skills and abilities should be useful in this server. Here are a few examples:
