@@ -27,7 +27,9 @@ The loot in this server has been heavily balanced and modified. Now, a lot of se
 
 They have also been created and tweaked in mind with maintaining a balance in the server and making all classes be useful, so you won't get a Golden Circlet with mind-immunity, but one with improved saving throws vs. mind affecting spells. There's **over 600+** of these unique items.
 
-Since the server is balanced for level 12, the maximum enhancement bonus is +3 and has the goal of low magic. You will not encounter items with immunities here, nor item properties that can invalidate a class, such as permanent Haste, True Seeing, Improved Evasion, etc. There's a more in-depth page you can look at [here](https://github.com/b5635/the-frozen-north/wiki/Loot).
+Since the server is balanced for level 12, the maximum enhancement bonus is +3 and has the goal of low magic. You will not encounter items with immunities here, nor item properties that can invalidate a class, such as permanent Haste, True Seeing, Improved Evasion, etc. I also do not believe in nerfing specific item types such as scimitars, rapiers, and scythes, which can be overpowered for a weaponmaster. Instead, I have opted to make them more rare and have versions/item properties that are not as good as say, a bastard sword or a club.
+
+There's a more in-depth page you can look at [here](https://github.com/b5635/the-frozen-north/wiki/Loot).
 
 ## Available Source
 The source code for this project is available, unlike 99% of the current PWs. I would like to be very transparent to whoever wants to play here, and allow people to modify or even host their own version of this PW, [following the license of course](https://github.com/b5635/the-frozen-north/wiki/License). Anyone is free to request features or do improvements to the server. I hope one day there would be a lot of people contributing to this project, so we can all enjoy a PW that is built and maintained by a community, not a private entity or owner.
