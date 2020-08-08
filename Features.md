@@ -15,6 +15,8 @@ I have designed it specifically in mind to be as close to vanilla as possible, w
 ## Tactical encounters
 This server is very heavily inspired from a server in 1.69 called "3 Towns". The encounters in this server are based off of that, as you will encounter challenging parties of melee warriors, ranged archers, and even spellcasting mages that you will have to deal with in your adventure. There are also resting ambushes, though rangers and druids can help reduce the chance of that. In places of great danger, you may need to not only be stocked up with potions, healing kits, and perhaps henchman or two, but also resort to tactics such as pulling enemies one by one or preventing their friends from getting line of sight and coming to their aid.
 
+![](https://i.imgur.com/ssUqO2P.png)
+
 There is also a morale system, where injured or dying enemies can call for help, request healing, or even flee in terror as the battle goes in favor of their foes.
 
 ## Henchman but More
