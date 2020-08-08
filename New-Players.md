@@ -39,6 +39,12 @@
 * You will be automatically revived if there are no enemies, no combat, and if there is a friendly person nearby, be it a player, henchman, or even a guard. This is similar to NWN 2. Only a complete party wipe means no recovery. Therefore, it is a good idea to team up!
 * A final option is respawning at the nearest Temple of Tyr.
 
+## Re-leveling
+* If you have made a mistake when leveling up, etc. you can go to the Academy in the Beggar's Nest district and talk to Geldar. He can put you back to level 1 and give you the equivalent of your current experience - for a modest fee, of course. As always, he can persuaded for a lower cost.
+
+## Changing Item Appearances
+* You can modify and dye your items in the Divine Elegance shop in the Blacklake district in Neverwinter. You will have to pay before entering, but you can use persuasion for a lower cost.
+
 ## Horses
 * Horse summoning stones can be bought at a stables outside of Neverwinter, providing quick travel.
 * Horses cannot be summoned in combat, and the following cannot be used while mounted: traps, lockpicking, stealth, and pickpocketing.
