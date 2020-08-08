@@ -1,0 +1,5 @@
+## Setting
+This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be asked to venture outside of Neverwinter to places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
+
+## Available Source
+The source code for this project is available, unlike 99% of the current PWs. I would like to be very transparent to whoever wants to play here, and allow people to modify or even host their own version of this PW. I hope one day there would be a lot of people contributing to this project, so we can all enjoy a PW that is built and maintained by a community, not a private entity or owner.
