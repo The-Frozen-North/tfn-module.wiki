@@ -7,12 +7,15 @@ This persistent world is set around Neverwinter and the surrounding areas, mainl
 Here are some of the areas in the server:
 
 The Cloaktower
+
 ![](https://i.imgur.com/V0YKZRH.png)
 
 Neverwinter Rural
+
 ![](https://us.v-cdn.net/5019558/uploads/editor/xa/utda6hfc6ewo.jpg)
 
 Beggar's Nest
+
 ![](https://us.v-cdn.net/5019558/uploads/editor/wf/bdsvjr29xqwx.png)
 
 ## Random Events
