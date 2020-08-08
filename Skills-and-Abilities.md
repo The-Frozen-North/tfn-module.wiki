@@ -7,4 +7,5 @@
 # Abilities
 
 ## Wisdom
-* Increase all XP when above 10, or decreases XP if below 10.
+* Has an effect based on your experience gained. 9 and under decreases XP, while 11 and above increases.
+* Always a good idea to throw up some Owl's Wisdom before turning in quests or killing a bunch of enemies.
