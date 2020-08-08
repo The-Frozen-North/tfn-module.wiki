@@ -8,6 +8,11 @@
 ## Appraise
 * Has a direct influence on merchant prices.
 
+## Pick pocket
+* Most NPCs and humanoids can be pick pocketed for additional loot.
+* Loot you can get from pick pocket do not drop on death, so it may be wise to pick pocket an enemy before killing them.
+* If you have angered some townsfolk or guards by pick pocketing, exiting the area should reset your faction.
+
 # Abilities
 
 ## Charisma
