@@ -45,7 +45,7 @@ All skills and abilities should be useful in this server. Here are a few example
 * Appraise and Charisma directly affects merchant prices.
 * Persuade can be used in many services and situations to either reduce a price or convince an NPC to join you.
 * Wisdom has an influence on the amount of XP gained.
-* Pick pocket can be used on all NPCs and most humanoid creatures. Loot gained from pick pocket is a bonus, as they do not drop on death.
+* Pick pocket can be used on most creatures.
 
 More info [here](https://github.com/b5635/the-frozen-north/wiki/Skills-and-Abilities).
 
