@@ -4,7 +4,7 @@
 This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be given a mission to venture outside of Neverwinter to places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
 
 ## Close to Vanilla
-The 
+I have designed it specifically in mind to be as close to vanilla as possible, with a few minor tweaks and changes to maintain balance. Players should be able to get into the server and start playing immediately without having to do a ton of upfront reading.
 
 ## Tactical encounters
 This server is very heavily inspired from a server in 1.69 called "3 Towns". The encounters in this server are based off of that, as you will encounter parties of melee warriors, ranged archers, and even spellcasting mages that you will have to deal with in your adventure. There are also resting ambushes, though rangers and druids can help reduce the chance of that. In places of great danger, you may need to not only be stocked up with potions, healing kits, a henchman, but also resort to tactics such as pulling enemies one by one or preventing their friends from getting line of sight and coming to their aid.
@@ -26,7 +26,7 @@ The loot in this server has been heavily balanced and modified. Now, a lot of se
 
 They have also been created and tweaked in mind with maintaining a balance in the server and making all classes be useful, so you won't get a Golden Circlet with mind-immunity, but one with improved saving throws vs. mind affecting spells. There's **over 600+** of these unique items.
 
-Since the server is balanced for level 12, the maximum enhancement bonus is +3. You will not encounter items with immunities here, nor item properties that can invalidate a class, such as permanent Haste, True Seeing or Improved Evasion. There's a more in-depth page you can look at [here](https://github.com/b5635/the-frozen-north/wiki/Loot).
+Since the server is balanced for level 12, the maximum enhancement bonus is +3 and the goal of low magic. You will not encounter items with immunities here, nor item properties that can invalidate a class, such as permanent Haste, True Seeing, Improved Evasion, etc. There's a more in-depth page you can look at [here](https://github.com/b5635/the-frozen-north/wiki/Loot).
 
 ## Available Source
-The source code for this project is available, unlike 99% of the current PWs. I would like to be very transparent to whoever wants to play here, and allow people to modify or even host their own version of this PW, [following the license of course](https://github.com/b5635/the-frozen-north/wiki/License). I hope one day there would be a lot of people contributing to this project, so we can all enjoy a PW that is built and maintained by a community, not a private entity or owner.
+The source code for this project is available, unlike 99% of the current PWs. I would like to be very transparent to whoever wants to play here, and allow people to modify or even host their own version of this PW, [following the license of course](https://github.com/b5635/the-frozen-north/wiki/License). Anyone is free to request features or do improvements to the server. I hope one day there would be a lot of people contributing to this project, so we can all enjoy a PW that is built and maintained by a community, not a private entity or owner.
