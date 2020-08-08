@@ -3,8 +3,13 @@
 ## Setting
 This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be given a mission to venture outside of Neverwinter to places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
 
+## Close to Vanilla
+The 
+
 ## Tactical encounters
-This server is very heavily inspired from a server in 1.69 called "3 Towns". The encounters in this server are based off of that, as you will encounter parties of melee warriors, ranged archers, and even spellcasting mages that you will have to deal with in your adventure. There are also resting ambushes, though rangers and druids can help reduce the chance of that.
+This server is very heavily inspired from a server in 1.69 called "3 Towns". The encounters in this server are based off of that, as you will encounter parties of melee warriors, ranged archers, and even spellcasting mages that you will have to deal with in your adventure. There are also resting ambushes, though rangers and druids can help reduce the chance of that. In places of great danger, you may need to not only be stocked up with potions, healing kits, a henchman, but also resort to tactics such as pulling enemies one by one or preventing their friends from getting line of sight and coming to their aid.
+
+There is also a morale system, where injured or dying enemies can call for help, request healing, or even flee in terror as the battle goes in favor of the player's.
 
 ## Abilities and Skills
 All skills and abilities should be useful in this server. Here are a few examples:
