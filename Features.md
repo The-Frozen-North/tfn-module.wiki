@@ -4,7 +4,7 @@ This is a low magic, low level action server.
 ## Setting
 This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be given a mission to venture outside of Neverwinter to dangerous places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
 
-## Random Events Engine
+## Random Events
 There is a random events engine very similar to Skyrim. You may encounter fellow militia recruits trying to push back enemy forces, a traveling merchant on the High Road, an adventurer looking to team up, or even a grizzly bear ambush near Neverwinter Woods.
 
 ## Close to Vanilla
