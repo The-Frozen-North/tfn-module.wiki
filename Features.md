@@ -5,7 +5,7 @@ This is a low magic, low level action server.
 This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be given a mission to venture outside of Neverwinter to dangerous places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
 
 Here are some of the areas in the server:
-![](blob:https://imgur.com/00098747-0ce4-4e2f-b794-bb888eb401f2)
+![](https://i.imgur.com/V0YKZRH.png)
 ![](https://us.v-cdn.net/5019558/uploads/editor/xa/utda6hfc6ewo.jpg)
 ![](https://us.v-cdn.net/5019558/uploads/editor/wf/bdsvjr29xqwx.png)
 
