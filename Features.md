@@ -10,6 +10,8 @@ This server is very heavily inspired from a server in 1.69 called "3 Towns". The
 All skills and abilities should be useful in this server. Here are a few examples:
 * Appraise and Charisma directly affects merchant prices.
 * Persuade can be used in many services and situations to either reduce a price or convince an NPC to join you.
+* Wisdom has an influence on the amount of XP gained.
+* Pick pocket can be used on all NPCs and most humanoid creatures. Loot gained from pick pocket is a bonus, as they do not drop on death.
 
 ## Roleplay without the Encumbrance
 Roleplay isn't enforced, though it is allowed and encouraged if you enjoy that. If you like the mechanics of a roleplay server (low magic, low level cap) but do not enjoy being weighed down by all the rules, in-character requirements, or a lengthy application process, then this is definitely the server for you!
