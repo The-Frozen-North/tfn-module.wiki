@@ -3,11 +3,21 @@
 ## Setting
 This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be given a mission to venture outside of Neverwinter to places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
 
+## Tactical encounters
+This server is very heavily inspired from a server in 1.69 called "3 Towns". The encounters in this server are based off of that, as you will encounter parties of melee warriors, ranged archers, and even spellcasting mages that you will have to deal with in your adventure.
+
+## Abilities and Skills
+All skills and abilities should be useful in this server. Here are a few examples:
+* Appraise and Charisma directly affects merchant prices.
+* Persuade can be used in many services and situations to either reduce a price or convince an NPC to join you.
+
 ## Roleplay without the Encumbrance
 Roleplay isn't enforced, though it is allowed and encouraged if you enjoy that. If you like the mechanics of a roleplay server (low magic, low level cap) but do not enjoy being weighed down by all the rules, in-character requirements, or a lengthy application process, then this is definitely the server for you!
 
 ## Balanced and hand-picked Loot
-The loot in this server has been heavily balanced and modified.
+The loot in this server has been heavily balanced and modified. Now, a lot of servers use completely random items with affixes and prefixes. In fact, those servers tend to use it for all of their items. I do not believe in using that, and I think that is unoriginal and lazy, as all you get is an item without much meaning or story. I have faithfully re-created items from classics such Baldur's Gate, Planescape: Torment, and other cRPG classics with their matching description and flavor text. They have also been created and tweaked in mind with maintaining a balance in the server and making all classes be useful, so you won't get a Golden Circlet with mind-immunity, but one with improved saving throws vs. mind affecting spells. There's **over 600** of these unique items.
+
+Since the server is balanced for level 12, the maximum enhancement bonus is +3.
 
 ## Available Source
-The source code for this project is available, unlike 99% of the current PWs. I would like to be very transparent to whoever wants to play here, and allow people to modify or even host their own version of this PW. I hope one day there would be a lot of people contributing to this project, so we can all enjoy a PW that is built and maintained by a community, not a private entity or owner.
+The source code for this project is available, unlike 99% of the current PWs. I would like to be very transparent to whoever wants to play here, and allow people to modify or even host their own version of this PW, [following the license of course](https://github.com/b5635/the-frozen-north/wiki/License). I hope one day there would be a lot of people contributing to this project, so we can all enjoy a PW that is built and maintained by a community, not a private entity or owner.
