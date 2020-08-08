@@ -4,7 +4,7 @@
 This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be given a mission to venture outside of Neverwinter to places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
 
 ## Tactical encounters
-This server is very heavily inspired from a server in 1.69 called "3 Towns". The encounters in this server are based off of that, as you will encounter parties of melee warriors, ranged archers, and even spellcasting mages that you will have to deal with in your adventure.
+This server is very heavily inspired from a server in 1.69 called "3 Towns". The encounters in this server are based off of that, as you will encounter parties of melee warriors, ranged archers, and even spellcasting mages that you will have to deal with in your adventure. There are also resting ambushes, though rangers and druids can help reduce the chance of that.
 
 ## Abilities and Skills
 All skills and abilities should be useful in this server. Here are a few examples:
@@ -19,7 +19,7 @@ The loot in this server has been heavily balanced and modified. Now, a lot of se
 
 They have also been created and tweaked in mind with maintaining a balance in the server and making all classes be useful, so you won't get a Golden Circlet with mind-immunity, but one with improved saving throws vs. mind affecting spells. There's **over 600+** of these unique items.
 
-Since the server is balanced for level 12, the maximum enhancement bonus is +3.
+Since the server is balanced for level 12, the maximum enhancement bonus is +3. You will not encounter items with immunities here, nor item properties that can invalidate a class, such as permanent Haste and True Seeing.
 
 ## Available Source
 The source code for this project is available, unlike 99% of the current PWs. I would like to be very transparent to whoever wants to play here, and allow people to modify or even host their own version of this PW, [following the license of course](https://github.com/b5635/the-frozen-north/wiki/License). I hope one day there would be a lot of people contributing to this project, so we can all enjoy a PW that is built and maintained by a community, not a private entity or owner.
