@@ -2,6 +2,7 @@
 * [Features](https://github.com/b5635/the-frozen-north/wiki/Features)
 * [Rules](https://github.com/b5635/the-frozen-north/wiki/Rules)
 * [New Players and Useful Information](https://github.com/b5635/the-frozen-north/wiki/New-Players)
+* [Skills and Abilities](https://github.com/b5635/the-frozen-north/wiki/Skills-and-Abilities)
 * [Loot](https://github.com/b5635/the-frozen-north/wiki/Loot)
 * [Class Changes](https://github.com/b5635/the-frozen-north/wiki/Class-Changes)
 * [Spell Changes](https://github.com/b5635/the-frozen-north/wiki/Spell-Changes)
