@@ -13,6 +13,12 @@
 * You can buy the necessary materials from Eltoora in the Cloaktower.
 * XP is no longer sacrificed in creation.
 
+## Mounted Combat
+* Required to attack while mounted.
+
+## Mounted Archery
+* Required to do range attacks while mounted.
+
 # Skills
 
 ## Persuade
