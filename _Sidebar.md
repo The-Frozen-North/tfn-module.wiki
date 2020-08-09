@@ -7,8 +7,9 @@
 * [Class Changes](https://github.com/b5635/the-frozen-north/wiki/Class-Changes)
 * [Spell Changes](https://github.com/b5635/the-frozen-north/wiki/Spell-Changes)
 
-### Builder's Guide (TODO)
+### Builder's Guide
 * [Vision](https://github.com/b5635/the-frozen-north/wiki/Vision)
 * [License](https://github.com/b5635/the-frozen-north/wiki/License)
 * [Building the Module](https://github.com/b5635/the-frozen-north/wiki/Building-the-Module)
 * [Running the Server](https://github.com/b5635/the-frozen-north/wiki/Running-the-Server)
+* [Contributing](https://github.com/b5635/the-frozen-north/wiki/Contributing)
