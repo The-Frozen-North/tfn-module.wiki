@@ -14,6 +14,6 @@ You can then build it by running `install.bat`, which should compile the module.
 
 Alternatively, you can run `nasher install --nssFlags:"-i override"` in your command line/terminal.
 
-If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
-
 If the scripts do not compile, just make sure that the override is either linked in nwn.ini or that you replaced the override folder with this repo's override. Then you can open it in the toolset and select Build > Build Module (with scripts checked)
+
+If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
