@@ -12,4 +12,5 @@ I just don't believe in getting paid for mods - not even a little. I have seen t
 Also, I am just a little disappointed that mods used to be shared so freely back then, and now everything's different with donations, closed source, etc. If you guys remember back in the old vault days and even Morrowind, crap like this wasn't an issue. Anyways, if you really want to understand my viewpoint, please check out the [Cathedral Modding Concept](https://www.reddit.com/r/skyrimmods/comments/a4tmrm/weapons_armors_and_clothing_the_cathedral_concept/), which I strongly believe in.
 
 In short:
+
 `In the Cathedral Concept, we consider modding a joint effort. We share our work with each other to foster further mod development, to keep the community alive, and to contribute in the construction of mods of monumental scale. Individually, our contributions may be small and not worth doing for themselves, but by each person contributing something, we construct something larger and more worthwhile than any of us could do on our own.`
