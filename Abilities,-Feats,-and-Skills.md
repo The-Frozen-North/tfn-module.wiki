@@ -1,3 +1,18 @@
+# Abilities
+
+## Charisma
+* Has a direct influence on merchant prices.
+
+## Wisdom
+* Has an effect based on your experience gained. 9 and under decreases XP, while 11 and above increases.
+* It is always a good idea to throw up some Owl's Wisdom before turning in quests or killing a bunch of enemies.
+
+# Feats
+
+## Brew Potion, Craft Wand, and Scribe Scroll
+* You can buy the necessary materials from Eltoora in the Cloaktower.
+* XP is no longer sacrificed in creation.
+
 # Skills
 
 ## Persuade
@@ -13,12 +28,3 @@
 * Loot you can get from pick pocket do not drop on death, so it may be wise to pick pocket an enemy before killing them.
 * If you have angered some townsfolk or guards by pick pocketing, exiting the area should reset your faction.
 * Players are immune to pick pocket.
-
-# Abilities
-
-## Charisma
-* Has a direct influence on merchant prices.
-
-## Wisdom
-* Has an effect based on your experience gained. 9 and under decreases XP, while 11 and above increases.
-* It is always a good idea to throw up some Owl's Wisdom before turning in quests or killing a bunch of enemies.
