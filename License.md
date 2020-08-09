@@ -12,4 +12,4 @@ I just don't believe in getting paid for mods - not even a little. I am just a l
 In short:
 `In the Cathedral Concept, we consider modding a joint effort. We share our work with each other to foster further mod development, to keep the community alive, and to contribute in the construction of mods of monumental scale. Individually, our contributions may be small and not worth doing for themselves, but by each person contributing something, we construct something larger and more worthwhile than any of us could do on our own.`
 
-If all the PWs released their mod files, I think NWN would be in an even better place.
+If all the persistent worlds released their files, I think NWN would benefit as a whole.
