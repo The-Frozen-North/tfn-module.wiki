@@ -1,35 +1,35 @@
 # Abilities
 
-## Charisma
+### Charisma
 * Has a direct influence on merchant prices.
 
-## Wisdom
+### Wisdom
 * Has an effect based on your experience gained. 9 and under decreases XP, while 11 and above increases.
 * It is always a good idea to throw up some Owl's Wisdom before turning in quests or killing a bunch of enemies.
 
 # Feats
 
-## Brew Potion, Craft Wand, and Scribe Scroll
+### Brew Potion, Craft Wand, and Scribe Scroll
 * You can buy the necessary materials from Eltoora in the Cloaktower.
 * XP is no longer sacrificed in creation.
 
-## Mounted Combat
+### Mounted Combat
 * Required to attack while mounted.
 
-## Mounted Archery
+### Mounted Archery
 * Required to do range attacks while mounted.
 
 # Skills
 
-## Persuade
+### Persuade
 * Used in most services to get a discount.
 * Used to persuade more than one henchman or follower to join your party.
 * Always try the persuade option before paying full price - who knows, you might get a lucky roll and save yourself some coin.
 
-## Appraise
+### Appraise
 * Has a direct influence on merchant prices.
 
-## Pick pocket
+### Pick pocket
 * Most NPCs and humanoids can be pick pocketed for additional loot.
 * Loot you can get from pick pocket do not drop on death, so it may be wise to pick pocket an enemy before killing them.
 * If you have angered some townsfolk or guards by pick pocketing, exiting the area should reset your faction.
