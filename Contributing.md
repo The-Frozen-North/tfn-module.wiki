@@ -5,4 +5,6 @@ Also, please know that I am very, very open to ideas and in fact a lot of the is
 Anyways, here is some of the stuff we need to get done:
 
 ## Areas
-Most or all of Neverwinter is pretty much done, but what we could really use is the outside lands of Neverwinter, specifically Neverwinter Woods and High Road North (Upper and Lower).
+![](https://i.imgur.com/Dl3jmCJ.jpg)
+
+Most or all of Neverwinter and the surrounding roads is pretty much done, but what we could really use is the outside lands of Neverwinter, specifically Neverwinter Woods and High Road North (Upper and Lower), and a clean up of the original Port Llast. The areas in pinkish red means they are not yet implemented, and what we need.
