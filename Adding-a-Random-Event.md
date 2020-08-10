@@ -4,4 +4,8 @@ Adding a random event is pretty simple. The first thing you need to do is look a
 
 Here is "Beggar's Nest - Great Graveyard". As you can see, there are three events: [eve_militia](https://github.com/b5635/the-frozen-north/blob/master/src/nss/eve_militia.nss), [eve_paladin](https://github.com/b5635/the-frozen-north/blob/master/src/nss/eve_paladin.nss), and [eve_ghoul](https://github.com/b5635/the-frozen-north/blob/master/src/nss/eve_ghoul.nss).
 
-There's a 1 in 3 chance of a random event occuring in an area. When that occurs, it will randomly select one of those events.
+There's a 1 in 3 chance of a random event occuring in an area. When that occurs, it will randomly select one of those events. The script is then executed on one of the randomly selected "EVENT_WP" waypoints in the area.
+
+Below is a screenshot of a few "EVENT_WP" waypoints in the area.
+
+![](https://i.imgur.com/ThiODTG.png)
