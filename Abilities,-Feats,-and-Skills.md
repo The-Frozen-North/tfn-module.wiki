@@ -1,7 +1,7 @@
 # Abilities
 
 ### Charisma
-* Has a direct influence on merchant prices.
+* Has a direct influence on merchant and gold prices.
 
 ### Wisdom
 * Has an effect based on your experience gained. 9 and under decreases XP, while 11 and above increases.
