@@ -1,7 +1,7 @@
 Please note that I developed this using Windows, so the instructions will be for that.
 
 ## Pre-requisites
-You will need [nasher.nim](https://github.com/squattingmonk/nasher.nim) and any of it's requirements before you can build the module by cloning.
+You will need [nasher.nim](https://github.com/squattingmonk/nasher.nim) and all of it's requirements before you can build the module fresh by cloning.
 
 ## Building
 Once you have nasher.nim installed, you can go ahead and clone the repository. 
