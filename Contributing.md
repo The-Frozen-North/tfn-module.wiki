@@ -1,4 +1,4 @@
-Well, for starters, you can take a look at the [issues](https://github.com/b5635/the-frozen-north/issues) and see if there's any you want to hammer out.
+Well, for starters, you can take a look at the [issues](https://github.com/b5635/the-frozen-north/issues) and see if there's any you want to hammer out. Fork the repo, do a pull request, and let's collaborate!
 
 Also, please know that I am very, very open to ideas and in fact a lot of the issues I have done have been suggested by players. So don't be shy and put in an issue - I'll be happy to discuss if we can implement it or not!
 
