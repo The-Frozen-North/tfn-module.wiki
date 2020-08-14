@@ -1,5 +1,5 @@
 ## Synopsis
-This is a low magic (+3), low level (capped at level 12) action server. As far as I'm aware, there doesn't appear to be a low level action server that's not burdened with RP rules. Expect challenging encounters, good mechanics, and to use all that you have in order to survive in this server. With lax rules, metagamers, powergamers, etc. are all welcome with open arms.
+This is a low magic (+3), low level (capped at level 12) action server. As far as I'm aware, there doesn't appear to be a low level action server that's not burdened with RP rules. Expect challenging encounters, good mechanics, and to use all that you have in order to survive in this server. With lax rules, metagamers, powergamers, and even roleplayers, etc. are all welcome with open arms.
 
 ## Setting
 This persistent world is set around Neverwinter and the surrounding areas, mainly around the Wailing Death, but re-imagined as a grand adventure. Similar to the original campaign, you are a new recruit attending the Adventurer's Academy, who is then tasked to restore order to the districts of Neverwinter before anything else. Later on, you will be given a mission to venture outside of Neverwinter to dangerous places such as the Mere of Dead Men, the Underdark, etc. in order to find a cure and save Neverwinter from peril.
