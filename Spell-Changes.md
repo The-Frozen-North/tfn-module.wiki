@@ -14,3 +14,6 @@
 ## Find Traps
 * Ability Modifier + Spell Level + Spell Focus + d20 vs Disarm DC.
 * Traps will always be shown, regardless of a successful disarm check.
+
+## Magic Weapon and Greater Magic Weapon
+* Now works with range weapons.
