@@ -1,4 +1,4 @@
-Please note that I developed this using Windows 10, so the instructions will be for that.
+Please note that I developed this using Windows 10, so the instructions and batch file will be for that.
 
 ## Pre-requisites
 You will need Docker to run the .bat files to pack or unpack the mods as well as run the server. [Get it here](https://www.docker.com/products/docker-desktop). There are .bat files that will pack/unpack the module files using Nasher.
