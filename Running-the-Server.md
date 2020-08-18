@@ -22,3 +22,5 @@ Also, create a text file in `server/config` and call it `nwserver.env`. Add thes
 `NWN_SERVERNAME=<NAME OF SERVER>`
 
 Finally, run 'run_server.bat' to start the docker instance for the server.
+
+If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
