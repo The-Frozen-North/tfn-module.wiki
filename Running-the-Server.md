@@ -1,13 +1,18 @@
+This is assuming Windows 10.
+
 ## Pre-requisites
-[NWNX:EE](https://github.com/nwnxee/unified)
+[Docker](https://docs.docker.com/docker-for-windows/install/)
 
 ## Running the server
-I used [Daz's WSL Guide](https://github.com/Daztek/NWNX-WSL) to get a development server running. I followed it to the letter and had no issue.
+Make sure you that you have ran 'install.bat' to build the module before continuing.
 
-**Please make sure your nwn.ini is pointing to your override or you have replaced your override with repository's.**
+Now to actually run the development server, you have two options: `run_server_dev.bat`, and `run_server_dev_no_treasure.bat`. Due to the systems of the module, it is recommended that you run the no treasure variant unless you are testing treasure, as generating the treasure takes a very, very long time.
 
-Make sure you use `run-server.sh` the server, or at least incorporate the environment variables and the correct NWNX plugins.
+Before running the production server, you will need to run 'update_server.bat' at least once to copy over the files needed. Do this after any time you have updated the module and wish to see it's changes.
 
-Please note that the server does take **a while** to start up - it's initializing areas, setting up and creating treasure, etc. It'll take about 5 or so minutes to finish, depending on your hardware. During this time the server will be set with a randomly generated password, but it will clear the password after it is done initializing.
+Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
+`NWN_PORT=5121
+NWN_PUBLICSERVER=1
+NWN_SERVERNAME=<NAME OF SERVER>`
 
-As always, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will be more than happy to help you get set up.
+Finally, run 'run_server.bat' to start the docker instance for the server.
