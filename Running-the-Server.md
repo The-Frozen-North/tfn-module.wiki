@@ -10,7 +10,7 @@ Make sure you that you have executed 'install.bat' to build the module before co
 Now to actually run the development server, you have two options: `run_server_dev.bat`, and `run_server_dev_no_treasure.bat`. Due to the systems of the module, it is recommended that you run the no treasure variant unless you are testing treasure, as generating the treasure takes a very, very long time.
 
 ### Running the Production Server
-Before running the production server, you will need to execute 'update_server.bat' at least once to copy over the files needed. Do this after any time you have updated the module and wish to see it's changes.
+Before running the production server, you will need to execute `update_server.bat` at least once to copy over the files needed. Do this after any time you have updated the module and wish to see it's changes.
 
 Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
 
