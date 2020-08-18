@@ -11,8 +11,8 @@ Now to actually run the development server, you have two options: `run_server_de
 Before running the production server, you will need to run 'update_server.bat' at least once to copy over the files needed. Do this after any time you have updated the module and wish to see it's changes.
 
 Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
-`NWN_PORT=5121
-NWN_PUBLICSERVER=1
-NWN_SERVERNAME=<NAME OF SERVER>`
+`NWN_PORT=5121'
+'NWN_PUBLICSERVER=1'
+'NWN_SERVERNAME=<NAME OF SERVER>`
 
 Finally, run 'run_server.bat' to start the docker instance for the server.
