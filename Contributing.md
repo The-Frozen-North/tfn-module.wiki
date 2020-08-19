@@ -7,9 +7,9 @@ If you are a novice builder, that is okay as well. I would be totally up for men
 Anyways, here is some of the stuff we need to get done:
 
 ## Areas
-![](https://i.imgur.com/Dl3jmCJ.jpg)
+![](https://cdn.discordapp.com/attachments/738783563012505651/744983065209602098/unknown.png)
 
-Very rough draft done using the free version of [Inkarnate](https://inkarnate.com/).
+Credit goes to Pomprant for the map.
 
 Most or all of Neverwinter and the surrounding roads is pretty much done, but what we could really use is the outside lands of Neverwinter, specifically Neverwinter Woods and High Road North (Upper and Lower), and a clean up of the original Port Llast. **The areas in pinkish red means they are not yet implemented, and what we need.**
 
