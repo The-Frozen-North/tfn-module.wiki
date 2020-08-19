@@ -8,7 +8,7 @@ Alternatively, you can install and use [nasher.nim](https://github.com/squatting
 ## Building
 Building the module is relatively simple - just run `install.bat`. This will create the mod file which is located at `modules/and_the_Wailing_Death.mod` in the root of the repo that was cloned/unzipped as well as it's associated mod folder. 
 
-Before continuing, please make sure either your nwn.ini (found in `C:\Users\<USERNAME>\Documents\Neverwinter Nights`) is pointing the override location to rour repository's override, or that you replace your override folder with the repository's (not recommended, back it up first).
+Before continuing, please make sure either your nwn.ini (found in `C:\Users\<USERNAME>\Documents\Neverwinter Nights`) is pointing the override location to our repository's override, or that you replace your override folder with the repository's (not recommended, back it up first).
 
 **This step is absolutely essential because it contains .2das, script sources, palette changes, and other things that are critical to the module.**
 
