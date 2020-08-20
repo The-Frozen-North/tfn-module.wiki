@@ -11,6 +11,5 @@ Anyways, here is some of the stuff we need to get done:
 
 Credit goes to Pomprant for the map.
 
-Most or all of Neverwinter and the surrounding roads is pretty much done, but what we could really use is the outside lands of Neverwinter, specifically Neverwinter Woods and High Road North (Upper and Lower), and a clean up of the original Port Llast. **The areas in pinkish red means they are not yet implemented, and what we need.**
-
+Most or all of Neverwinter and the surrounding roads is pretty much done, but what we could really use is the outside lands of Neverwinter, specifically Neverwinter Woods and High Road North (Upper and Lower), and a clean up of the original Port Llast.
 I'd also appreciate if you wanted to take a look at the current areas and adjust it, whether it is treasure placement, enemies, placeables, etc.
