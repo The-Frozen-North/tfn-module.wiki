@@ -15,9 +15,9 @@ Run `run_server_dev.bat` to start the server.
 **Make sure you have executed** `run_server_dev_seed.bat` **at least once it or it will shut down.**
 
 ### Running the Production Server
-Before running the production server, you will need to execute `update_server.bat` at least once to copy over the files needed. Do this after any time you have updated the module and wish to see it's changes. 
+**Make sure you have executed** `run_server_dev_seed.bat` **at least once before running the following .bat file.**
 
-**Make sure you have executed** `run_server_dev_seed.bat` **at least once or the server will shut down.**
+Before running the production server, you will need to execute `update_server.bat` at least once to copy over the files needed. Do this after any time you have updated the module and wish to see it's changes. 
 
 Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
 
