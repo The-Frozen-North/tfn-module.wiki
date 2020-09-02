@@ -10,6 +10,7 @@
 ### Builder's Guide
 * [Vision](https://github.com/b5635/the-frozen-north/wiki/Vision)
 * [License](https://github.com/b5635/the-frozen-north/wiki/License)
+* [Getting Started](https://github.com/b5635/the-frozen-north/wiki/Getting-Started)
 * [Building the Module](https://github.com/b5635/the-frozen-north/wiki/Building-the-Module)
 * [Running the Server](https://github.com/b5635/the-frozen-north/wiki/Running-the-Server)
 * [Contributing](https://github.com/b5635/the-frozen-north/wiki/Contributing)
