@@ -2,8 +2,19 @@ This picks up from [Getting Started](https://github.com/b5635/the-frozen-north/w
 
 Also, please have a goal in mind when contributing. It can be something like adding placeables and decoration to the city core, revamping the roads of Neverwinter, etc. You can also get an idea of what to work on by taking a look at the [issues](https://github.com/b5635/the-frozen-north/issues).
 
+## Updating your Repository
+Because the repository you have is a fork, it is not automatically updated or synced with the latest one. Always make sure it is updated before starting a branch. Here's the command to merge the upstream: `Branch > Merge into Current Branch`, or by pressing `Control + Shift + M (Command + Shift + M on a Mac)`
+
+![](https://i.imgur.com/qJcQcul.png)
+
+Select 'upstream/master', and merge.
+
+![](https://i.imgur.com/fUxV1UX.png)
+
+Run `nasher_install.bat` to synchronize your module files. **Do not do this if you have some uncommitted changes or you may lose them.**
+
 ## Making a Branch
-We can make a branch in GitHub Desktop for that by going to `Branch > New Branch` or by pressing `Control + Shift + N (Command + Shift + N on a Mac)`. 
+We can group up our changes by making a branch in GitHub Desktop. Do this by going to `Branch > New Branch` or by pressing `Control + Shift + N (Command + Shift + N on a Mac)`. 
 
 ![](https://i.imgur.com/8SKWsUA.png)
 
