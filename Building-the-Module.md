@@ -41,9 +41,10 @@ We will need to add an argument that points it to the GitHub repository, like so
 
 `"C:\Program Files (x86)\Steam\steamapps\common\Neverwinter Nights\bin\win32\nwtoolset.exe" -userdirectory "C:\Users\b11\Documents\GitHub\the-frozen-north"`
 
+Always use the shortcut you have created to start the toolset when editing this project, otherwise it won't see it.
 
 ## Running the Toolset
-You should be able to see "and_the_Wailing_Death" when you run the toolset.
+You should be able to see "and_the_Wailing_Death" when you run the toolset. If you do not see it, then try building the module by running `nasher_install.bat` and/or checking if your `-userdirectory` argument is pointing to your GitHub repository.
 
 ![](https://i.imgur.com/maljHx6.png)
 
