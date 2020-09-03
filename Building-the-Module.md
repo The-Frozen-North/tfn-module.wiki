@@ -17,7 +17,7 @@ Running the `nasher_install.bat` will create the mod file which is located at `m
 ![](https://i.imgur.com/bWs857c.png)
 
 ## Running the Toolset
-We need to run the toolset with a special argument that points to the files here. There are two choices: 
+We need to run the toolset with a special argument that points to the files in the repository. There are two choices: 
 
 a) Default installs for Steam (GoG and BDC support incoming).
 
