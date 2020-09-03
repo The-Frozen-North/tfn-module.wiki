@@ -19,12 +19,12 @@ Running the `nasher_install.bat` will create the mod file which is located at `m
 ## Running the Toolset
 We need to run the toolset with a special argument that points to the files in the repository. There are two choices: 
 
-a) Default installs for Steam (GoG and BDC support incoming).
+a) Default installs for Steam and GoG (GBDC support incoming).
 
 b) Creating your own shortcut.
 
 ### a) Default installs for Steam
-This will only work if you have Steam installed to `C:\Program Files (x86)\Steam` and if you have elected to not change the install location for NWN:EE. Simply run `toolset.bat` and it should start the toolset.
+This will only work if you have Steam installed to `C:\Program Files (x86)\Steam` and if you have elected to not change the install location for NWN:EE, or if you have GoG, NWN:EE installed to `C:\Program Files (x86)\GOG Galaxy\Games\Neverwinter Nights Enhanced Edition\`. Simply run `toolset.bat` and it should start the toolset.
 
 ### b) Creating your own shortcut
 You will need to navigate to where your nwtoolset.exe resides and create a shortcut.
