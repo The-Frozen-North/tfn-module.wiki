@@ -32,3 +32,12 @@ After doing that, you should see some changes in GitHub Desktop. Let's add a sum
 Finally, we will publish this branch to your forked repository.
 
 ![](https://i.imgur.com/8okW4W5.png)
+
+## Adding a Pull Request
+Go to this [page](https://github.com/b5635/the-frozen-north/compare), then click "compare across forks".
+
+![](https://i.imgur.com/DDrqCIf.png)
+
+Next, select the "head repository" field and select your forked repository (has your GitHub name in it)
+
+![](https://i.imgur.com/D1dKfUD.png)
