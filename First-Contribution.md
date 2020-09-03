@@ -11,7 +11,7 @@ Let's say our goal is adding enemy bugbears to Neverwinter Wood.
 
 ![](https://i.imgur.com/0l8GDnn.png)
 
-## Unpacking
+## Unpacking and adding a Commit
 Okay, so we've modified the area to have some bugbear encounters. Run `nasher_unpack_folder.bat` to extract the files into `src` so git can recognize the changes.
 
 After doing that, you should see some changes in GitHub Desktop. Let's add a summary, an optional description, and then "Commit".
