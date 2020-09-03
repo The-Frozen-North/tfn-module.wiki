@@ -12,7 +12,7 @@ Building the module is relatively simple - just run `nasher_install.bat`. This w
 
 Running the `nasher_install.bat` will create the mod file which is located at `modules/and_the_Wailing_Death.mod` in the root of the repo that was cloned, as well as it's associated mod folder. 
 
-**Do not run this before committing any changes you have made, as you may lose them!**
+**IMPORTANT: Do not run this before committing any changes you have made, as you may lose them!**
 
 ![](https://i.imgur.com/bWs857c.png)
 
