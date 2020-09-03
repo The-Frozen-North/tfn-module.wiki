@@ -6,7 +6,7 @@ You will need Docker to run the .bat files to pack or unpack the mods as well as
 Alternatively, you can install and use [nasher.nim](https://github.com/squattingmonk/nasher.nim) to build the .mod file yourself.
 
 ## Building
-Building the module is relatively simple - just run `install.bat`. This will create the mod file which is located at `modules/and_the_Wailing_Death.mod` in the root of the repo that was cloned/unzipped as well as it's associated mod folder. 
+Building the module is relatively simple - just run `nasher_install.bat`. This will create the mod file which is located at `modules/and_the_Wailing_Death.mod` in the root of the repo that was cloned, as well as it's associated mod folder. 
 
 Before continuing, please make sure either your nwn.ini (found in `C:\Users\<USERNAME>\Documents\Neverwinter Nights`) is pointing the override location to our repository's override, or that you replace your override folder with the repository's (not recommended, back it up first).
 
