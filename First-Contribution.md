@@ -7,7 +7,7 @@ Because the repository you have is a fork, it is not automatically updated or sy
 
 ![](https://i.imgur.com/qJcQcul.png)
 
-Select 'upstream/master', and merge.
+Select `upstream/master`, and merge.
 
 ![](https://i.imgur.com/fUxV1UX.png)
 
