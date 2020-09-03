@@ -17,6 +17,25 @@ Running the `nasher_install.bat` will create the mod file which is located at `m
 ![](https://i.imgur.com/bWs857c.png)
 
 ## Running the Toolset
-We need to run the toolset with a special argument that points to the files here. 
+We need to run the toolset with a special argument that points to the files here. There are two choices: 
+a) Default installs for Steam (GoG and BDC support incoming).
+b) Creating your own shortcut.
+
+### a) Default installs for Steam
+This will only work if you have Steam installed to `C:\Program Files (x86)\Steam` and if you have elected to not change the install location for NWN:EE. Simply run `toolset.bat` and it should start the toolset.
+
+### b) Creating your own shortcut
+You will need to navigate to where your nwtoolset.exe resides and create a shortcut.
+
+![](https://i.imgur.com/hAneU8m.png)
+
+## Running the Toolset
+You should be able to see "and_the_Wailing_Death" when you run the toolset.
+
+![](https://i.imgur.com/maljHx6.png)
+
+**Make sure you always select the option "YES - open directory"**
+
+![](https://i.imgur.com/wN29b6B.png) 
 
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
