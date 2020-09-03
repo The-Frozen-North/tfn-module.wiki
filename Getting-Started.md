@@ -1,6 +1,6 @@
 Hello, and thank you for your interest in contributing to The Frozen North! Any and all contributions are greatly welcome, and with your help we can shape a truly wonderful world for us to play in. If you have any questions, please do not hesitate to ask on [Discord](https://discord.gg/qKqRUDZ). 
 
-The following is a guide without using any sort of CLI on a Windows 10 envirornment.
+The following is a guide without using any sort of CLI on a Windows 10 envirornment. If you already know how to use git for commanmd line and wish to do it that way then this guide may not be for you.
 
 ## Requirements
 Before we get started, we need a place for us to collaborate in as well as a few tools for module development. They are as a listed:
