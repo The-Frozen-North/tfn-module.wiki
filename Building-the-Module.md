@@ -16,4 +16,7 @@ Running the `nasher_install.bat` will create the mod file which is located at `m
 
 ![](https://i.imgur.com/bWs857c.png)
 
+## Running the Toolset
+We need to run the toolset with a special argument that points to the files here. 
+
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
