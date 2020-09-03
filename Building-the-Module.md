@@ -6,7 +6,13 @@ You will need Docker to run the .bat files to pack or unpack the mods as well as
 Alternatively, you can install and use [nasher.nim](https://github.com/squattingmonk/nasher.nim) to build the .mod file yourself.
 
 ## Building
-Building the module is relatively simple - just run `nasher_install.bat`. This will create the mod file which is located at `modules/and_the_Wailing_Death.mod` in the root of the repo that was cloned, as well as it's associated mod folder. 
+Building the module is relatively simple - just run `nasher_install.bat`. This will be located in the root of your repository. You can access it in GitHub Desktop by going to `Repository > Show in Explorer`.
+
+![](https://i.imgur.com/i6JimGa.png)
+
+Running the batch file will create the mod file which is located at `modules/and_the_Wailing_Death.mod` in the root of the repo that was cloned, as well as it's associated mod folder.
+
+![](https://i.imgur.com/bWs857c.png)
 
 Afterwards, open it in the toolset and select Build > Build Module (with scripts checked), otherwise the module will not run as not all the scripts are compiled.
 
