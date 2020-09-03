@@ -24,3 +24,5 @@ Next, we'll select your forked repository, which has a "fork" icon with dots and
 ![](https://i.imgur.com/8jfS00h.png)
 
 Press the blue "Clone" button to start downloading a local copy of your repository.
+
+Next, we'll start [building the module](https://github.com/b5635/the-frozen-north/wiki/Building-the-Module)
