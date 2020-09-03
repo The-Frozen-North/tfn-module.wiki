@@ -15,4 +15,10 @@ We'll need to fork the repository, which will allow you to play with a copy of a
 ![](https://i.imgur.com/No84SH8.png)
 
 ## Cloning the Forked Repository
-Next thing we will need to do is clone a local copy of the forked repository using GitHub Desktop.
+Next thing we will need to do is clone a local copy of the forked repository using GitHub Desktop. It may prompt you to login, in which case use your GitHub credentials. Now to actually clone the repository, Choose File > Clone repository... or press Control + Shift + O (Command + Shift + O on a Mac)
+
+![](https://i.imgur.com/VEqOFxX.png)
+
+Next, we'll select your forked repository, which has a "fork" icon with dots and has your GitHub username in it. **Make sure you aren't selecting the one with b5635, because that's me!**
+
+![](https://i.imgur.com/8jfS00h.png)
