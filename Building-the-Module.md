@@ -52,6 +52,8 @@ You should be able to see "and_the_Wailing_Death" when you run the toolset. If y
 
 **Make sure you always select the option "YES - open directory"**
 
-![](https://i.imgur.com/wN29b6B.png) 
+![](https://i.imgur.com/wN29b6B.png)
+
+Next up is either [running the server](https://github.com/b5635/the-frozen-north/wiki/Running-the-Server) or adding your first contribution.
 
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
