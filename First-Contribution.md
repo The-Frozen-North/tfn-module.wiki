@@ -41,3 +41,7 @@ Go to this [page](https://github.com/b5635/the-frozen-north/compare), then click
 Next, select the "head repository" field and select your forked repository (has your GitHub name in it)
 
 ![](https://i.imgur.com/D1dKfUD.png)
+
+Select the "compare" field, and pick the branch you were working on.
+
+![](https://i.imgur.com/5EFKJQW.png)
