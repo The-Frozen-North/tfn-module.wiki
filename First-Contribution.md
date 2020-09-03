@@ -17,3 +17,7 @@ Okay, so we've modified the area to have some bugbear encounters. Run `nasher_un
 After doing that, you should see some changes in GitHub Desktop. Let's add a summary, an optional description, and then "Commit".
 
 ![](https://i.imgur.com/dJx7Sce.png)
+
+Finally, we will publish this branch to your forked repository.
+
+![](https://i.imgur.com/8okW4W5.png)
