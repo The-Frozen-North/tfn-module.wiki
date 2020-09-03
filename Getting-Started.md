@@ -3,7 +3,7 @@ Hello, and thank you for your interest in contributing to The Frozen North! Any 
 The following is a guide without using any sort of CLI on a Windows 10 envirornment. If you already know how to use git from command line and wish to do it that way then this guide may not be for you.
 
 ## Requirements
-Before we get started, we need a place for us to collaborate in as well as a few tools for module development. They are as a listed:
+Before we get started, we need a place (GitHub) for us to collaborate in as well as a few tools for module development. The following is needed for that to happen:
 
 * [A GitHub account](https://github.com/join)
 * [GitHub Desktop](https://desktop.github.com/) (optional if you use CLI)
