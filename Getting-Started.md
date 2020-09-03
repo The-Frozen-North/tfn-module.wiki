@@ -8,4 +8,6 @@ Before we get started, we need a place for us to collaborate in as well as a few
 * [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
 ## Forking the Repository
-We'll need to fork the repository, which will allow you to play with a copy of a repository. 
+We'll need to fork the repository, which will allow you to play with a copy of a repository. It's found on the top right hand of the page. If you don't see it, then you probably aren't [logged in to GitHub](https://github.com/login).
+
+![](https://i.imgur.com/No84SH8.png)
