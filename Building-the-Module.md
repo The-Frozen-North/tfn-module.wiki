@@ -19,12 +19,14 @@ Running the `nasher_install.bat` will create the mod file which is located at `m
 ## Running the Toolset
 We need to run the toolset with a special argument that points to the files in the repository. There are two choices: 
 
-a) Installs for Steam and GoG (recommended).
+a) Installs for Steam, GoG and default Beamdog Client installs (recommended).
 
 b) Creating your own shortcut.
 
 ### a) Default installs for Steam
-This will work if you have Steam installed to `C:\Program Files (x86)\Steam` and if you have elected to not change the install location for NWN:EE, or if you have GoG, NWN:EE installed to `C:\Program Files (x86)\GOG Galaxy\Games\Neverwinter Nights Enhanced Edition`. If it doesn't find it, it will attempt to search for it through the registry. Simply run `toolset.bat` and it should start the toolset.
+This will work if you have Steam installed to `C:\Program Files (x86)\Steam` and if you have elected to not change the install location for NWN:EE, if you have GoG, NWN:EE installed to `C:\Program Files (x86)\GOG Galaxy\Games\Neverwinter Nights Enhanced Edition`, or if you have Beamdog and it is installed to 'C:\Users\%USERNAME%\Beamdog Library\00785\'. If it doesn't find it, it will attempt to search for it through the registry for Steam and GoG installs. 
+
+Simply run `toolset.bat` and it should start the toolset.
 
 ### b) Creating your own shortcut
 You will need to navigate to where your nwtoolset.exe resides and create a shortcut.
