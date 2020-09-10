@@ -36,9 +36,8 @@
 
 ## Death and Revival
 ![](https://i.imgur.com/x4nNLfX.png)
-* Dying results in an instant loss of XP and Gold. You will never lose XP below your current level.
-* You will be automatically revived if there are no enemies, no combat, and if there is a friendly person nearby, be it a player, henchman, or even a guard. This is similar to NWN 2. Only a complete party wipe means no recovery. Therefore, it is a good idea to team up!
-* A final option is respawning at the nearest Temple of Tyr.
+* Respawning results in loss of XP and Gold, and will teleport you to the nearest Temple of Tyr. You will never lose XP below your current level.
+* You will be automatically revived if there are no enemies, no combat, and if there is a friendly person nearby, be it a player, henchman, or even a guard. This is similar to NWN 2. Only a complete party wipe means no recovery. Therefore, it is a good idea to travel with a friend, even if it is a henchman for the possibility to be revived and prevent the loss of XP and gold.
 
 ## Re-leveling
 * If you have made a mistake when leveling up, etc. you can go to the Academy in the Beggar's Nest district and talk to Geldar. He can put you back to level 1 and give you the equivalent of your current experience - for a modest fee, of course. As always, he can persuaded for a lower cost.
