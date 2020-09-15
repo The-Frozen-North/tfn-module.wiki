@@ -4,7 +4,7 @@ This project is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/lic
 
 NC: Non-commercial. I specifically chose this so that you _cannot_ make money from this project, whether it is donations, Patreon, PayPal, etc. **This includes donations for paying or hosting the server and/or the hardware and will be considered commercial, and in violation of the license**.
 
-SA: Share-alike. If you are modifying this project and/or changing it, you _must_ make it available for the public with the same license. As the entirety of the project is available (the source), **you must also make the source public in it's entirety or it will be in violation of the license**. **Any files or snippets that you use from this project that is not from stock Bioware or community contributions with their own licenses, you must make those file(s) available as well, or it will be in violation of the license**.
+SA: Share-alike. If you are modifying this project and/or changing it, you _must_ make it available for the public with the same license. As the entirety of the project is available (the source), **you must also make the source public in it's entirety or it will be in violation of the license**. **Any files or snippets that you use from this project that is not from stock Bioware or community contributions with their own licenses, you must make those files available as well, or it will be in violation of the license**.
 
 ## Why? 
 I just don't believe in getting paid for mods - not even a little. I have seen this abused in many servers not only in Neverwinter Nights, but also modding in the elder scroll communities, the Sims, and I am sure many, many others.
