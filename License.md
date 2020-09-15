@@ -17,7 +17,7 @@ Also, I am just a little disappointed that mods used to be shared so freely back
 
 **For that reason, please do not use my scripts, areas, etc if you do not want other players/persistent worlds/modules to benefit from your improvements or changes to those as well**.
 
-Anyways, if you really want to understand my viewpoint, please check out the [Cathedral Modding Concept](https://www.reddit.com/r/skyrimmods/comments/a4tmrm/weapons_armors_and_clothing_the_cathedral_concept/), which I strongly believe in.
+Anyways, if you really want to understand my viewpoint, please check out the [Cathedral vs. Parlor](https://wryemusings.com/Cathedral%20vs.%20Parlor.html). I strongly believe in the Cathedral Modding Concept.
 
 In short:
 
