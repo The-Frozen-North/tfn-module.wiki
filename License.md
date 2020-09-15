@@ -9,13 +9,13 @@ SA: Share-alike. If you are modifying this project and/or changing it, you _must
 **Any files or snippets that you use from this project that is not from stock Bioware or community contributions with their own licenses, you must make those files available as well, or it will be in violation of the license**.
 
 ## Why? 
-I just don't believe in getting paid for mods - not even a little. I have seen this abused in many servers not only in Neverwinter Nights, but also modding in the elder scroll communities, the Sims, and I am sure many, many others. Even if I were to allow donations, how do I divvy it up amongst other contributors in an open-source project? Money coming into play is never a good thing for modding communities, at least in my opinion. Anyways, if I ever run into a spot of financial trouble then I have bigger things to worry about that contributing to this mod, and I'll pass along the server and vault to someone else to take up the torch.
+I just don't believe in getting paid for mods - not even a little. I have seen this abused in many servers not only in Neverwinter Nights, but also modding in the elder scroll communities, the Sims, and I am sure many, many others. Even if I were to allow donations, how do I divvy it up amongst other contributors in a collaborative project? Money coming into play is never a good thing for modding communities, at least in my opinion. Anyways, if I ever run into a spot of financial trouble then I have bigger things to worry about that contributing to this mod, and I'll pass along the server and vault to someone else to take up the torch.
 
 Also, I am just a little disappointed that mods used to be shared so freely back then, and now everything's different with donations, closed source, etc. If you guys remember back in the old vault days and even Morrowind, crap like this wasn't an issue - everyone is so used to sharing and not competing with each other for the greater good of the community. Frankly, for me this is a much bigger issue than the previous one about monetary gain, as nearly 99% of the current persistent worlds for Neverwinter Nights are closed source.
 
-**One of my biggest inspirations in this project being open is so that it may encourage other persistent worlds to be open as well, and stop the ongoing gatekeeping that is present in older gaming communities.**
+**One of my biggest inspirations in this project being open is so that it may encourage other persistent worlds to be open as well, and stop the ongoing gatekeeping that is present in older gaming communities, especially this one.**
 
-**Please do not use my scripts, areas, etc if you do not want other players/persistent worlds/modules to benefit from your improvements or changes to those as well**.
+**For that reason, please do not use my scripts, areas, etc if you do not want other players/persistent worlds/modules to benefit from your improvements or changes to those as well**.
 
 Anyways, if you really want to understand my viewpoint, please check out the [Cathedral Modding Concept](https://www.reddit.com/r/skyrimmods/comments/a4tmrm/weapons_armors_and_clothing_the_cathedral_concept/), which I strongly believe in.
 
