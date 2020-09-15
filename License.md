@@ -2,14 +2,16 @@
 
 This project is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which has been chosen very specifically. There are a few things I would like to point out in particular:
 
-NC: Non-commercial. I specifically chose this so that you _cannot_ make money from this project, whether it is donations, Patreon, PayPal, etc. **This includes donations for paying or hosting the server and/or the hardware and will be considered commercial**.
+NC: Non-commercial. I specifically chose this so that you _cannot_ make money from this project, whether it is donations, Patreon, PayPal, etc. **This includes donations for paying or hosting the server and/or the hardware and will be considered commercial, and in violation of the license**.
 
-SA: Share-alike. If you are modifying this project and/or changing it, you _must_ make it available for the public with the same license. As the entirety of the project is available (the source), **you must also make the source public in it's entirety**.
+SA: Share-alike. If you are modifying this project and/or changing it, you _must_ make it available for the public with the same license. As the entirety of the project is available (the source), **you must also make the source public in it's entirety or it will be in violation of the license**. **Any files or snippets that you use from this project that is not from stock Bioware or community contributions with their own licenses, you must make those file(s) available as well, or it will be in violation of the license**.
 
 ## Why? 
 I just don't believe in getting paid for mods - not even a little. I have seen this abused in many servers not only in Neverwinter Nights, but also modding in the elder scroll communities, the Sims, and I am sure many, many others.
 
-Also, I am just a little disappointed that mods used to be shared so freely back then, and now everything's different with donations, closed source, etc. If you guys remember back in the old vault days and even Morrowind, crap like this wasn't an issue. Anyways, if you really want to understand my viewpoint, please check out the [Cathedral Modding Concept](https://www.reddit.com/r/skyrimmods/comments/a4tmrm/weapons_armors_and_clothing_the_cathedral_concept/), which I strongly believe in.
+Also, I am just a little disappointed that mods used to be shared so freely back then, and now everything's different with donations, closed source, etc. If you guys remember back in the old vault days and even Morrowind, crap like this wasn't an issue. **One of my biggest inspirations in this project being open is so that it may encourage other persistent worlds to be open as well.**
+
+Anyways, if you really want to understand my viewpoint, please check out the [Cathedral Modding Concept](https://www.reddit.com/r/skyrimmods/comments/a4tmrm/weapons_armors_and_clothing_the_cathedral_concept/), which I strongly believe in.
 
 In short:
 
