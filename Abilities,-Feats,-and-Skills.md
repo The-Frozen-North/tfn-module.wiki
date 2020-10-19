@@ -21,6 +21,7 @@
 * Dire rats have hide in plain sight.
 * Wolves start with cleave, gain great cleave at level 6, and improved critical at level 9.
 * Dire wolves start with knockdown and gain improved knockdown at level 6.
+* Dire boars start with toughness.
 
 
 ### Familiars
