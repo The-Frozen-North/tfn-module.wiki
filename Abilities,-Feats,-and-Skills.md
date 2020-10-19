@@ -31,10 +31,10 @@
 * Familiars no longer have immunity to mind-affecting spells.
 * Familiars gain an enhancement bonus every 4 levels. Familiars who already have an additional damage bonus may only gain attack bonuses instead.
 * Mephits lose damage reduction but gain scaling damage bonuses.
-* Bats have scaling sonic damage and vampiric regneration.
+* Bats have scaling sonic damage and vampiric regeneration, and monstrous blindsight (60 feet).
 * Pixies have scaling sneak attacks and have on-hit sleep.
 * Faerie dragons have on-hit stun.
-* Eyeballs have True Seeing, monstrous blindsight (60 feet), and are immune to sneak attacks.
+* Eyeballs have True Seeing, and are immune to sneak attacks.
 * Imps have scaling damage reduction (versus requirements to pierce DR), regeneration, and resistances to acid, cold, and electricity.
 * Hellhounds can gain cleave and knockdown at the appropriate levels.
 * Ravens start with disarm, mobility, spring attack, and dodge. Improved disarm is gained at level 3, opportunist is gained at level 6, and improved critical is gained at level 9. They also have naturally high AC.
