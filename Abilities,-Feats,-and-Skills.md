@@ -9,6 +9,32 @@
 
 # Feats
 
+### Animal Companions
+* Hit dice is based on the sum of Ranger, Druid, and Shifter levels.
+* Size of animal companion is based on amount of applicable class levels.
+* All animal companions gain evasion. It is upgraded to improved evasion at level 12.
+* All animal companions gain uncanny dodge at the same rate as [barbarians](https://nwn.fandom.com/wiki/Uncanny_dodge).
+* Animal companions gain an enhancement bonus every 4 levels.
+* Hawks start with disarm, mobility, spring attack, and dodge. Improved disarm is gained at level 3 and opportunist is gained at level 6. They also have naturally high AC.
+* Badgers gain scaling wounding on-hit and immunity to fear.
+
+### Familiars
+* Hit dice is based on the sum of Wizard, Sorcerer, Pale Master, and Red Dragon Disciple levels.
+* Size of familiar is based on amount of applicable class levels.
+* All familiars have scaling spell resistance.
+* Familiars no longer have immunity to mind-affecting spells.
+* Familiars gain an enhancement bonus every 4 levels. Familiars who already have an additional damage bonus may only gain attack bonuses instead.
+* Mephits lose damage reduction but gain scaling damage bonuses.
+* Bats have scaling sonic damage and vampiric regneration.
+* Pixies have scaling sneak attacks and have on-hit sleep.
+* Faerie dragons have on-hit stun.
+* Beholders have True Seeing and monstrous blindsight (60 feet).
+* Imps have scaling damage reduction (versus requirements to pierce DR), regeneration, and resistances to acid, cold, and electricity.
+* Hellhounds can gain cleave and knockdown at the appropriate levels.
+* Ravens start with disarm, mobility, spring attack, and dodge. Improved disarm is gained at level 3 and opportunist is gained at level 6. They also have naturally high AC.
+* Panthers no longer have evasion and uncanny dodge.
+
+
 ### Brew Potion, Craft Wand, and Scribe Scroll
 * You can buy the necessary materials from Eltoora in the Cloaktower.
 * XP is no longer sacrificed in creation.
