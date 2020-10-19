@@ -30,7 +30,7 @@
 * All familiars have scaling spell resistance, AC, and weapon damage, some of which progress faster than others.
 * Familiars no longer have immunity to mind-affecting spells.
 * Familiars gain an enhancement bonus every 4 levels. Familiars who already have an additional damage bonus may only gain attack bonuses instead.
-* Mephits lose damage reduction but gain scaling damage bonuses.
+* Mephits lose damage reduction but gain scaling damage bonuses and regeneration.
 * Bats have scaling sonic damage and vampiric regeneration, and monstrous blindsight (60 feet).
 * Pixies have scaling sneak attacks and have on-hit sleep.
 * Faerie dragons have on-hit stun.
