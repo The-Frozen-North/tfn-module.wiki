@@ -1,10 +1,10 @@
 ## Sorcerers and Wizards
-* Familiars have been reworked. See the [changes](https://github.com/b5635/the-frozen-north/blob/master/src/nss/pet_tweak.nss) in this script. If you are not satisfied with your familiar, you can change it for free by talking to Eltoora at the Cloaktower in Neverwinter.
+* Familiars have been reworked. [See here](https://github.com/b5635/the-frozen-north/wiki/Abilities,-Feats,-and-Skills#familiars). If you are not satisfied with your familiar, you can change it for free by talking to Eltoora at the Cloaktower in Neverwinter.
 
 ## Rangers and Druids
 
 * Having at least one class in either ranger or druid will reduce the chance of a resting ambush. This is also applied party wide.
-* Animal Companions have been reworked. See the [changes](https://github.com/b5635/the-frozen-north/blob/master/src/nss/pet_tweak.nss) in this script. If you are not satisfied with your animal companion, you can change it for free by talking to Nyatar at the Great Tree in Neverwinter.
+* Animal Companions have been reworked. [See here](https://github.com/b5635/the-frozen-north/wiki/Abilities,-Feats,-and-Skills#animal-companions). If you are not satisfied with your animal companion, you can change it for free by talking to Nyatar at the Great Tree in Neverwinter.
 
 ## Monks
 
