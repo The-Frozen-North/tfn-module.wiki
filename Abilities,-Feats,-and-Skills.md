@@ -14,25 +14,31 @@
 * Size of animal companion is based on amount of applicable class levels.
 * All animal companions gain evasion. It is upgraded to improved evasion at level 12.
 * All animal companions gain uncanny dodge at the same rate as [barbarians](https://nwn.fandom.com/wiki/Uncanny_dodge).
+* All animal companions have scaling AC and weapon damage, some of which progress faster than others.
 * Animal companions gain an enhancement bonus every 4 levels.
-* Hawks start with disarm, mobility, spring attack, and dodge. Improved disarm is gained at level 3 and opportunist is gained at level 6. They also have naturally high AC.
+* Hawks start with disarm, mobility, spring attack, and dodge. Improved disarm is gained at level 3, opportunist is gained at level 6, and improved critical is gained at level 9. They also have naturally high AC.
 * Badgers gain scaling wounding on-hit and immunity to fear.
+* Dire rats have hide in plain sight.
+* Wolves start with cleave, gain great cleave at level 6, and improved critical at level 9.
+* Dire wolves start with knockdown and gain improved knockdown at level 6.
+
 
 ### Familiars
 * Hit dice is based on the sum of Wizard, Sorcerer, Pale Master, and Red Dragon Disciple levels.
 * Size of familiar is based on amount of applicable class levels.
-* All familiars have scaling spell resistance.
+* All familiars have scaling spell resistance, AC, and weapon damage, some of which progress faster than others.
 * Familiars no longer have immunity to mind-affecting spells.
 * Familiars gain an enhancement bonus every 4 levels. Familiars who already have an additional damage bonus may only gain attack bonuses instead.
 * Mephits lose damage reduction but gain scaling damage bonuses.
 * Bats have scaling sonic damage and vampiric regneration.
 * Pixies have scaling sneak attacks and have on-hit sleep.
 * Faerie dragons have on-hit stun.
-* Beholders have True Seeing and monstrous blindsight (60 feet).
+* Eyeballs have True Seeing, monstrous blindsight (60 feet), and are immune to sneak attacks.
 * Imps have scaling damage reduction (versus requirements to pierce DR), regeneration, and resistances to acid, cold, and electricity.
 * Hellhounds can gain cleave and knockdown at the appropriate levels.
-* Ravens start with disarm, mobility, spring attack, and dodge. Improved disarm is gained at level 3 and opportunist is gained at level 6. They also have naturally high AC.
+* Ravens start with disarm, mobility, spring attack, and dodge. Improved disarm is gained at level 3, opportunist is gained at level 6, and improved critical is gained at level 9. They also have naturally high AC.
 * Panthers no longer have evasion and uncanny dodge.
+* Pseudodragons have scaling damage reduction (versus requirements to pierce DR), start with dodge, mobility, and spring attack, gain weapon specialization at level 6, and improved critical at level 9.
 
 
 ### Brew Potion, Craft Wand, and Scribe Scroll
