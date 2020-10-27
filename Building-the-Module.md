@@ -1,10 +1,5 @@
 Please note that I developed this using Windows 10, so the instructions and batch file will be for that.
 
-## Pre-requisites
-You will need Docker to run the .bat files to pack or unpack the mods as well as run the server. [Get it here](https://www.docker.com/products/docker-desktop). There are .bat files that will pack/unpack the module files using Nasher.
-
-Alternatively, you can install and use [nasher.nim](https://github.com/squattingmonk/nasher.nim) to build the .mod file yourself.
-
 ## Building
 Building the module is relatively simple - just run `nasher_install.bat`. This will be located in the root of your repository. You can access it in GitHub Desktop by going to `Repository > Show in Explorer`, or pressing `Control + Shift + F (Command + Shift + F on a Mac)`
 
