@@ -17,3 +17,6 @@
 
 ## Magic Weapon and Greater Magic Weapon
 * Now works with range weapons.
+
+## Continual Flame
+* Only temporary on items.
