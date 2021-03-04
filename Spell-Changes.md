@@ -16,7 +16,7 @@
 * Traps will always be shown, regardless of a successful disarm check.
 
 ## Magic Weapon and Greater Magic Weapon
-* Now works with range weapons and gloves.
+* Now works with range weapons, ammunition, and gloves.
 
 ## Continual Flame
 * Only temporary on items.
