@@ -30,7 +30,8 @@
 
 ## Merchants
 * Certain districts have different kinds of merchants.
-* Only Olgerd in the Docks district will buy items.
+* Pawnshops such as Olgerd in the Docks district will buy items at the best price.
+* Items sold to stores will be transferred to their local pawnshops.
 * Only Eltoora in the Cloaktower will identify items.
 * Buying and selling items are affected by both your charisma score and your appraisal skill.
 
