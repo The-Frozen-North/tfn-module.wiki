@@ -20,3 +20,9 @@
 
 ## Continual Flame
 * Only temporary on items.
+
+## Lesser Planar Ally
+* All summons now have maximized Hit Points for their class/race.
+* Imps are now wizards, gaining an array of new spells such as improved invisibility, firebrand, lightning bolt, magic missile, etc.
+* Lantern Archons gain increased stats, magic circle vs. evil, searing lights, and holy pulses. They also regain their missing creature properties and do 2d4 divine damage on hit. For damage reduction purposes, their weapon is treated as +3.
+* Red Slaads lose power attack but gain knockdown. They also gain a powerful slam attack, increased claw damage, and their claws can infect others with slaad eggs.
