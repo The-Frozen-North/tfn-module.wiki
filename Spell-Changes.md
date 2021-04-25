@@ -36,5 +36,5 @@
 * Umber Hulks gain confusion gaze but loses true seeing.
 * Pixies gain Tasha's Hideous Laughter and lesser dispel magic. They lose spell immunities but gain 16 spell resistance. They also have a Pixie Lance, a +1 dagger that inflicts sleep on hit, with weapon finesse.
 * Spiders gain web bolt, immunity to web, and immunity to mind-affecting spells.
-* Trolls are now 100% more vulnerable to acid and fire.
+* Trolls are now 50% more vulnerable to acid and fire.
 * All shapes should merge all items, including weapons.
