@@ -30,3 +30,8 @@
 ## True Seeing
 * No longer gives true sight
 * +20 to Spot, See Invisibility, and Ultravision
+
+## Polymorph Self
+* Zombies gain full undead properties. Strength is increased from 14 to 16, Dexterity is decreased from 14 to 12.
+* Umber Hulks gain confusion gaze
+* Pixies gain entangle and dispel magic
