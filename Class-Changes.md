@@ -6,6 +6,9 @@
 * Having at least one class in either ranger or druid will reduce the chance of a resting ambush. This is also applied party wide.
 * Animal Companions have been reworked. [See here](https://github.com/b5635/the-frozen-north/wiki/Abilities,-Feats,-and-Skills#animal-companions). If you are not satisfied with your animal companion, you can change it for free by talking to Nyatar at the Great Tree in Neverwinter.
 
+## Druids and Shifters
+* All shapes should merge with all items, including weapons.
+
 ## Monks
 
 * Quarterstaves and shurikens now count as monk weapons alongside kamas.
