@@ -13,3 +13,6 @@
 ## Clerics and Blackguards
 
 * Evil clerics and blackguards can dominate undead instead of destroying them. They can only control a total number of undead with a combined HD equal to or less than the clerics level.
+
+## Shadowdancers
+* Hide in Plain Sight has a cooldown of 10 seconds, which is reduced by 1 second for every level of shadowdancer you have. For example, if you are a 5th level Shadowdancer, Hide in Plain Sight has a cooldown of only 5 seconds.
