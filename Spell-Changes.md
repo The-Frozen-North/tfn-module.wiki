@@ -32,7 +32,7 @@
 * +20 to Spot, See Invisibility, and Ultravision
 
 ## Polymorph Self
-* Zombies gain full undead properties and their attacks inflict Zombie Creep disease. It's also increased to 1d8 damage with +2 vampiric regeneration. Strength is increased from 14 to 16, Dexterity is decreased from 14 to 12. They have +1/10 damage reduction instead of 10 physical resistance.
+* Zombies gain full undead properties and their attacks inflict Zombie Creep disease. Strength is increased from 14 to 16, Dexterity is decreased from 14 to 12. They now have 5 physical resistance instead of 10.
 * Umber Hulks gain confusion gaze but loses true seeing.
 * Pixies gain entangle and dispel magic. They lose spell immunities but gain 16 spell resistance. They also have a Pixie Lance, a +1 dagger that inflicts sleep on hit, with weapon finesse.
 * Spiders gain web bolt, immunity to web, and immunity to mind-affecting spells.
