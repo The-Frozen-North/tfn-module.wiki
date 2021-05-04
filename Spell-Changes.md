@@ -43,11 +43,19 @@
 These are spell changes that I have thought about implementing:
 
 * Harm: capped at 10 HP/level
-* Heal: capped at 10 HP/level
+* Heal/Mass Heal: capped at 10 HP/level. Maybe affected by Healing Domain?
 * Circle of Death: Level 9 immunity cap removed
 * Bigby's Forceful Hand: 14 + d20 strength bonus replaced by Ability Modifier + Spell Focus + Greater Spell Focus + d20
 * Greater Magic Weapon: capped at +2
 * Darkfire: 1d6 fire damage as damage bonus
 * Flame Weapon: 1d6 fire damage as damage bonus
+* Divine Favor: +1 attack/damage every 4 levels instead of 3, does not stack with Divine Power or Battletide
+* Divine Power: Divine Favor and Battletide does not stack
+* Battletide: Divine Power and Battletide does not stack
+* Dominate Person: Affects humanoids and monstrous humanoids
+* Isaac's Greater/Lesser Missile Storm: Max of Caster Lvl/2 missiles per target.
+* Shield of Faith: Capped at +2
+* Regenerate and Monstrous Regeneration: Does not stack
+* Magic Fang and Greater Magic Fang: Does not stack
 
 These are not finalized and subject to change
