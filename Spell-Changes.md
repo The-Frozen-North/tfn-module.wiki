@@ -20,7 +20,7 @@
 * Now works with range weapons, ammunition, and gloves.
 
 ## Lesser Planar Ally
-* The summon aspect is now actually worthwhile.
+* The summoning aspect is now actually worthwhile.
 
 ## True Seeing
 * No longer gives true sight
