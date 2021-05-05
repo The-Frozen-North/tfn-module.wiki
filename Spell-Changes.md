@@ -42,8 +42,8 @@
 ## Proposed Changes
 These are spell changes that I have thought about implementing:
 
-* Harm: capped at 10 HP/level
-* Heal/Mass Heal: capped at 10 HP/level. Maybe affected by Healing Domain?
+* ~~Harm: capped at 10 HP/level~~
+* ~~Heal/Mass Heal: capped at 10 HP/level. Maybe affected by Healing Domain?~~
 * Circle of Death: Level 9 immunity cap removed
 * Bigby's Forceful Hand: 14 + d20 strength bonus replaced by Ability Modifier + Spell Focus + Greater Spell Focus + d20
 * Greater Magic Weapon: capped at +2
