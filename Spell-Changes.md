@@ -18,9 +18,6 @@
 ## Magic Weapon and Greater Magic Weapon
 * Now works with range weapons, ammunition, and gloves.
 
-## Continual Flame
-* Only temporary on items.
-
 ## Lesser Planar Ally
 * All summons now have maximized Hit Points for their class/race.
 * Imps are now sorcerers, gaining an array of new spells such as elemental shield, mage armor, shield, ghostly visage, invisibility, fireball, magic missile, etc.
