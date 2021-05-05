@@ -55,7 +55,7 @@ These are spell changes that I have thought about implementing:
 * Dominate Person: Affects humanoids and monstrous humanoids
 * Isaac's Greater/Lesser Missile Storm: Max of Caster Lvl/2 missiles per target.
 * Shield of Faith: Capped at +2
-* Regenerate and Monstrous Regeneration: Does not stack
-* Magic Fang and Greater Magic Fang: Does not stack
+* Regenerate: Does not stack with itself
+* Greater Sanctuary: 1 round/level, with a diminishing return, capped at 25%. This is cleared on rest and is on a separate DR from invisibility. 
 
 These are not finalized and subject to change
