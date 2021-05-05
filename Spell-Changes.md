@@ -20,10 +20,7 @@
 * Now works with range weapons, ammunition, and gloves.
 
 ## Lesser Planar Ally
-* All summons now have maximized Hit Points for their class/race.
-* Imps are now sorcerers, gaining an array of new spells such as elemental shield, mage armor, shield, ghostly visage, invisibility, fireball, magic missile, etc.
-* Lantern Archons gain increased stats, magic circle vs. evil, searing lights, and holy pulses. They also regain their missing creature properties and do 2d4 divine damage on hit. For damage reduction purposes, their weapon is treated as +2.
-* Red Slaads lose power attack but gain knockdown. They also gain a powerful slam attack, increased claw damage which can infect others with slaad eggs, and chaos spittle.
+* The summon aspect is now actually worthwhile.
 
 ## True Seeing
 * No longer gives true sight
