@@ -44,6 +44,7 @@ These are spell changes that I have thought about implementing:
 * Circle of Death: Level 9 immunity cap removed
 * Bigby's Forceful Hand: 14 + d20 strength bonus replaced by Ability Modifier + Spell Focus + Greater Spell Focus + d20
 * Greater Magic Weapon: capped at +2
+* Greater Magic Fang: capped at +2
 * Darkfire: 1d6 fire damage as damage bonus
 * Flame Weapon: 1d6 fire damage as damage bonus
 * Divine Favor: +1 attack/damage every 4 levels instead of 3, does not stack with Divine Power or Battletide
