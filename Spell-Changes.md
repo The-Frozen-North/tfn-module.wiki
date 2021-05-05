@@ -57,5 +57,6 @@ These are spell changes that I have thought about implementing:
 * Shield of Faith: Capped at +2
 * Regenerate: Does not stack with itself
 * Greater Sanctuary: 1 round/level, with a diminishing return, capped at 25%. This is cleared on rest and is on a separate DR from invisibility. 
+* Magic Vestment: Capped at +2
 
 These are not finalized and subject to change
