@@ -1,6 +1,7 @@
 ## General
 * Area of effect spells do not stack. However, they may overlap if they are not placed on top of eachother.
 * Weapon buff spells do not stack.
+* Damage shield spells do not stack.
 * Summon Creature spells have been rebalanced. As an example dire wolves (Summon Creature III) are much better than dire boars (Summon Creature II) when compared to vanilla. Their HitDice has been matched to when they can first be cast i.e. dire badgers are level 1, dire wolves are level 5.
 
 ## Invisibility
@@ -35,6 +36,9 @@
 * Spiders gain web bolt, immunity to web, and immunity to mind-affecting spells.
 * Trolls are now 50% more vulnerable to acid and fire.
 * All shapes should merge all items, including weapons.
+
+## Raise Dead
+* Can revive players that have been revived too many times by the party revival mechanic as well as clear party revival constitution damage.
 
 ## Proposed Changes
 These are spell changes that I have thought about implementing:
