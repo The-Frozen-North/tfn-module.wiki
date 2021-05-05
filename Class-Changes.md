@@ -21,10 +21,5 @@
 * Hide in Plain Sight has a cooldown of 10 seconds, which is reduced by 1 second for every level of shadowdancer you have. For example, if you are a 5th level Shadowdancer, Hide in Plain Sight has a cooldown of only 5 seconds.
 
 ## Proposed Changes
-* Palemaster and RDD levels count towards arcane spellcasting
-* Class summons do not count towards summon limit, including palemaster summon undead, blackguard summon fiend, and shadowdancer summon shadow. They are also buffed/rebalanced. 
-* Shifter: Lizardfolk shape loses Freedom of Movement, gains regeneration (+2 or +3)
-* Shifter: Wyrmlings lose true seeing
-* Shifter: Weapons are reduced to +1
-* Druid wildshape: Some shapes are buffed/reworked
-* Harper Scout: Un-nerfed invisibility
+* Class summons are now good.
+* Druid wildshape: Some useless shapes are now useful
