@@ -30,9 +30,9 @@
 * +20 to Spot, See Invisibility, and Ultravision
 
 ## Polymorph Self
-* Zombies gain full undead properties and their attacks inflict Zombie Creep disease. Strength is increased from 14 to 16, Dexterity is decreased from 14 to 12. They now have 5 physical resistance instead of 10.
+* Zombies gain full undead properties and have 5 physical resistance instead of 10.
 * Umber Hulks gain confusion gaze but loses true seeing.
-* Pixies gain Tasha's Hideous Laughter and lesser dispel magic. They lose spell immunities but gain 16 spell resistance. They also have a Pixie Lance, a +1 dagger that inflicts sleep on hit, with weapon finesse.
+* Pixies gain Tasha's Hideous Laughter, lesser dispel magic, 16 spell resistance, and a +1 dagger with on-hit sleep but lose spell immunities.
 * Spiders gain web bolt, immunity to web, and immunity to mind-affecting spells.
 * Trolls are now 50% more vulnerable to acid and fire.
 * All shapes should merge all items, including weapons.
@@ -43,17 +43,13 @@
 ## Proposed Changes
 These are spell changes that I have thought about implementing:
 
-* Circle of Death: Level 9 immunity cap removed
+* Circle of Death: Level 9 and up immunity removed
 * Bigby's Forceful Hand: 14 + d20 strength bonus replaced by Ability Modifier + Spell Focus + Greater Spell Focus + d20
 * Greater Magic Weapon: capped at +2
 * Greater Magic Fang: capped at +2
-* Darkfire: 1d6 fire damage as damage bonus
-* Flame Weapon: 1d6 fire damage as damage bonus
 * Divine Favor: +1 attack/damage every 4 levels instead of 3, does not stack with Divine Power or Battletide
 * Divine Power: Divine Favor and Battletide does not stack
 * Battletide: Divine Power and Battletide does not stack
-* Dominate Person: Affects humanoids and monstrous humanoids
-* Isaac's Greater/Lesser Missile Storm: Max of Caster Lvl/2 missiles per target.
 * Shield of Faith: Capped at +2
 * Greater Sanctuary: 1 round/level, with a diminishing return, capped at 25%. This is cleared on rest and is on a separate DR from invisibility. 
 * Magic Vestment: Capped at +2
