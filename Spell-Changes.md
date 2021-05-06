@@ -1,8 +1,9 @@
+Any significant spell changes will be described here.
+
 ## General
 * Area of effect spells do not stack. However, they may overlap if they are not placed on top of eachother.
 * Weapon buff spells do not stack.
 * Damage shield spells do not stack.
-* Summon Creature spells have been rebalanced.
 
 ## Invisibility
 * Invisibility spells now last in rounds and have a diminishing return, capped at 25%. This is cleared on rest. 
@@ -19,12 +20,10 @@
 ## Magic Weapon and Greater Magic Weapon
 * Now works with range weapons, ammunition, and gloves.
 
-## Lesser Planar Ally
-* The summoning aspect is now actually worthwhile.
-
 ## True Seeing
 * No longer gives true sight
 * +20 to Spot, See Invisibility, and Ultravision
+* TODO: Immunity to Phantasmal Killer and Weird
 
 ## Polymorph Self
 * Zombies gain full undead properties and have 5 physical resistance instead of 10.
@@ -40,14 +39,10 @@
 ## Proposed Changes
 These are spell changes that I have thought about implementing:
 
-* Circle of Death: Level 9 and up immunity removed
-* Bigby's Forceful Hand: 14 + d20 strength bonus replaced by Ability Modifier + Spell Focus + Greater Spell Focus + d20
-* Greater Magic Weapon: capped at +2
-* Divine Favor: +1 attack/damage every 4 levels instead of 3, does not stack with Divine Power or Battletide
-* Divine Power: Divine Favor and Battletide does not stack
-* Battletide: Divine Power and Battletide does not stack
-* Shield of Faith: Capped at +2
+* Circle of Death: One level 9 or higher target can be affected
+* Bigby's Forceful Hand: Strength modifier check now uses Ability modifier + Spell Focuses
+* Greater Magic Weapon and Magic Vestment: Now progresses every 4 levels instead of 3
+* Divine Favor: +1 attack/damage every 4 levels instead of 3. Divine Favor and Divine Power do not stack
 * Greater Sanctuary: 1 round/level, with a diminishing return, capped at 25%. This is cleared on rest and is on a separate DR from invisibility. 
-* Magic Vestment: Capped at +2
 
 These are not finalized and subject to change
