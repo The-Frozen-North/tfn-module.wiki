@@ -25,12 +25,12 @@ Any significant spell changes will be described here.
 * TODO: Immunity to Phantasmal Killer and Weird
 
 ## Polymorph Self
-* Zombies gain full undead properties and have 5 physical resistance instead of 10.
+* Zombies gain full undead properties, a +1 club, and have 5 physical resistance instead of 10.
 * Umber Hulks gain confusion gaze but loses true seeing.
-* Pixies gain Tasha's Hideous Laughter, lesser dispel magic, 16 spell resistance, and a +1 dagger with on-hit sleep but lose spell immunities.
+* Pixies gain Tasha's Hideous Laughter, lesser dispel magic, 16 spell resistance, and a +1 dagger.
 * Spiders gain web bolt, immunity to web, and immunity to mind-affecting spells.
 * Trolls are now 50% more vulnerable to acid and fire.
-* All shapes should merge all items, including weapons.
+* Items are now merged.
 
 ## Raise Dead
 * Can revive players that have been revived too many times by the party revival mechanic as well as clear party revival constitution damage.
