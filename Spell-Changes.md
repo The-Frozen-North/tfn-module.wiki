@@ -39,7 +39,7 @@ Any significant spell changes will be described here.
 These are spell changes that I have thought about implementing:
 
 * Circle of Death: One level 9 or higher target can be affected
-* Bigby's Forceful Hand: Strength modifier check now uses Ability modifier + Spell Focuses
+* Bigby's Forceful Hand: Strength modifier is now 9.
 * Greater Magic Weapon and Magic Vestment: Progression changed from every 3 levels to 4.
 * Divine Favor: Divine favor progression changed from every 3 levels to 4. Divine Favor and Divine Power do not stack
 * Greater Sanctuary: 1 round/level, with a diminishing return, capped at 25%. This is cleared on rest and is on a separate DR from invisibility. 
