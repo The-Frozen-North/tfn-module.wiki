@@ -21,8 +21,7 @@ Any significant spell changes will be described here.
 * Now works with range weapons, ammunition, and gloves.
 
 ## True Seeing
-* No longer gives true sight
-* +20 to Spot, See Invisibility, and Ultravision
+* True sight replaced with +20 to Spot, See Invisibility, and Ultravision
 * TODO: Immunity to Phantasmal Killer and Weird
 
 ## Polymorph Self
@@ -41,8 +40,8 @@ These are spell changes that I have thought about implementing:
 
 * Circle of Death: One level 9 or higher target can be affected
 * Bigby's Forceful Hand: Strength modifier check now uses Ability modifier + Spell Focuses
-* Greater Magic Weapon and Magic Vestment: Now progresses every 4 levels instead of 3
-* Divine Favor: +1 attack/damage every 4 levels instead of 3. Divine Favor and Divine Power do not stack
+* Greater Magic Weapon and Magic Vestment: Progression changed from every 3 levels to 4.
+* Divine Favor: Divine favor progression changed from every 3 levels to 4. Divine Favor and Divine Power do not stack
 * Greater Sanctuary: 1 round/level, with a diminishing return, capped at 25%. This is cleared on rest and is on a separate DR from invisibility. 
 
-These are not finalized and subject to change
+These are not finalized and subject to change.
