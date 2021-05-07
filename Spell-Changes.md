@@ -4,11 +4,24 @@ Any significant spell changes will be described here.
 * Area of effect spells do not stack. However, they may overlap if they are not placed on top of eachother.
 * Weapon buff spells do not stack.
 * Damage shield spells do not stack.
+* Magic Vestment, Greater Magic Weapon, and Divine Favor now progresses every 4 levels.
+
+## Bigby's Forceful Hand
+* Strength modifier is now 9.
+
+## Circle of Death
+* One level 9 or higher target can be affected.
+
+## Divine Favor and Divine Power
+* Does not stack with each other. 
 
 ## Invisibility
 * Invisibility spells now last in rounds and have a diminishing return, capped at 25%. This is cleared on rest. 
 * The concealment from improved invisibility will still last in turns and is always applied. 
 * Invisibility sphere ignores this rule, but only lasts 1 round for every 3 caster levels.
+
+## Greater Sanctuary
+* Now lasts in rounds and have a diminishing return, capped at 25%. This is cleared on rest.
 
 ## Knock
 * Ability Modifier + Spell Level + Spell Focus + d20 vs Unlock DC.
@@ -34,14 +47,3 @@ Any significant spell changes will be described here.
 
 ## Raise Dead
 * Can revive players that have been revived too many times by the party revival mechanic as well as clear party revival constitution damage.
-
-## Proposed Changes
-These are spell changes that I have thought about implementing:
-
-* Circle of Death: One level 9 or higher target can be affected
-* Bigby's Forceful Hand: Strength modifier is now 9.
-* Greater Magic Weapon and Magic Vestment: Progression changed from every 3 levels to 4.
-* Divine Favor: Divine favor progression changed from every 3 levels to 4. Divine Favor and Divine Power do not stack
-* Greater Sanctuary: 1 round/level, with a diminishing return, capped at 25%. This is cleared on rest and is on a separate DR from invisibility. 
-
-These are not finalized and subject to change.
