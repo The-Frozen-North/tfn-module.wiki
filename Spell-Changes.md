@@ -1,8 +1,8 @@
 Any significant spell changes will be described here.
 
 ## General
-* Area of effect spells do not stack. However, they may overlap if they are not placed on top of eachother.
-* Weapon buff spells do not stack.
+* Area of effect spells do not stack. However, they may overlap if they are not placed on top of each other.
+* Weapon buff spells work with range weapons, ammunition, and gloves and do not stack with each other.
 * Damage shield spells do not stack.
 * Magic Vestment, Greater Magic Weapon, and Divine Favor now progresses every 4 levels.
 
@@ -29,9 +29,6 @@ Any significant spell changes will be described here.
 ## Find Traps
 * Ability Modifier + Spell Level + Spell Focus + d20 vs Disarm DC.
 * Traps will always be shown, regardless of a successful disarm check.
-
-## Magic Weapon and Greater Magic Weapon
-* Now works with range weapons, ammunition, and gloves.
 
 ## True Seeing
 * True sight replaced with +20 to Spot, See Invisibility, and Ultravision
