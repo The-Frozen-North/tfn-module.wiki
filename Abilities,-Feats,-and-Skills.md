@@ -31,6 +31,9 @@
 * Used to gain access to restricted areas.
 * Used to complete a bounty instantly. Bounties completed in this fashion only reward half the XP.
 
+### Craft Weapon
+* Used to create ammunition from ammo makers.
+
 ### Persuade
 * Used in most services to get a discount.
 * Used to persuade more than one henchman or follower to join your party.
