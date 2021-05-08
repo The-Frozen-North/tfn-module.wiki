@@ -1,4 +1,4 @@
-## Hey, listen
+# Hey, listen
 
 This project is licensed under [GNU Affero General Public License v3](https://www.gnu.org/licenses/agpl-3.0.en.html), which has been chosen very specifically. Here is a thing I would like to point out in particular:
 
