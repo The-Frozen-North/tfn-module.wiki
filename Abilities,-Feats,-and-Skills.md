@@ -19,6 +19,9 @@
 * You can buy the necessary materials from Eltoora in the Cloaktower.
 * XP is no longer sacrificed in creation.
 
+### Weapon Focus/Weapon Specialization Unarmed Strikes
+* Now applies to creature attacks.
+
 ### Mounted Combat
 * Required to attack while mounted.
 
