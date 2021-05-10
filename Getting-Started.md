@@ -7,6 +7,7 @@ Before we get started, we need a place (GitHub) for us to collaborate in as well
 
 * [A GitHub account](https://github.com/join)
 * [GitHub Desktop](https://desktop.github.com/) (optional if you use CLI)
+* [Docker](https://www.docker.com/products/docker-desktop)
 
 ## Forking the Repository
 We'll need to fork the repository, which will allow you to play with a copy of a repository. It's found on the top right hand of the page. If you don't see it, then you probably aren't [logged in to GitHub](https://github.com/login).
