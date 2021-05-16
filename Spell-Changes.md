@@ -15,6 +15,9 @@ Any significant spell changes will be described here.
 ## Divine Favor and Divine Power
 * Does not stack with each other. 
 
+## Flame Weapon and Darkfire
+* These are now damage bonuses instead of on-hit.
+
 ## Invisibility
 * Invisibility spells now last in rounds and have a diminishing return, capped at 25%. This is cleared on rest. 
 * The concealment from improved invisibility will still last in turns and is always applied. 
