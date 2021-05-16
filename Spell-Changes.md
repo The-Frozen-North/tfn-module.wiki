@@ -16,7 +16,7 @@ Any significant spell changes will be described here.
 * Does not stack with each other. 
 
 ## Flame Weapon and Darkfire
-* These are now damage bonuses instead of on-hit.
+* These are now damage bonuses instead of on-hit. Flame weapon starts at d4 fire damage, Darkfire starts at d6 fire damage and scales every six levels.
 
 ## Invisibility
 * Invisibility spells now last in rounds and have a diminishing return, capped at 25%. This is cleared on rest. 
