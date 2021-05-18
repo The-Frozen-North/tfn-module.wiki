@@ -56,7 +56,6 @@
 * Loot you can get from pick pocket do not drop on death, so it may be wise to pick pocket an enemy before killing them.
 * If you have angered some townsfolk or guards by pick pocketing, exiting the area should reset your faction.
 * Players are immune to pick pocket.
-* You can pickpocket your own henchman for their loot.
 
 ## Ride
 * Used to prevent yourself from being knocked down while mounted.
