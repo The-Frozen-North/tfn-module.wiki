@@ -14,6 +14,10 @@ If it is a bounty, then the tag should start with `b_`. All others should start 
 
 ### Setting up the Quest Giver
 
-We will first need to add some variables to the quest giver. Let's open up the area `Neverwinter - City Core` and find Bethany. You can do this in the area, or on the left pane of the toolset. Once you've found her, right click on her and select `Variables`.
+We will first need to add some variables to the quest giver. Let's open up the area `Neverwinter - City Core` and find Bethany. 
 
 ![](https://i.imgur.com/nUHEAfQ.png)
+You can do this in the area, or on the left pane of the toolset. Once you've found her, right click on her and select `Variables`.
+
+![](https://i.imgur.com/WYFNSuI.png)
+Here are it's variables. The following are important:
