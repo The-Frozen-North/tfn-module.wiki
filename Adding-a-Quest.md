@@ -23,7 +23,7 @@ You can do this in the area, or on the left pane of the toolset. Once you've fou
 
 ### Variables
 
-Here are it's variables. The following are important:
+Here are it's variables. The # directly corresponds to the script target in the conversations. The following are important:
 * heartbeat_script: The script with this name will be triggered on the creature's heartbeat. We almost always use this script - `hb_q_talktome` to play a voice emote to notify players if they have a quest stage eligible and/or a quest that is ready to be started.
 * quest#: The quest stage that can be targeted on this NPC (more on this later)
 * quest#_reward_item: Upon reaching this quest stage, the player will be rewarded with an item with the specified ResRef.
