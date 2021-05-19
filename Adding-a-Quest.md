@@ -29,6 +29,8 @@ Here are it's variables. The following are important:
 * quest#_reward_item: Upon reaching this quest stage, the player will be rewarded with an item with the specified ResRef.
 * quest#_reward_xp_level: The target level for this quest. If a player is lower than the target level, more XP will be rewarded and vice versa.
 * quest#_reward_xp_tier: The tier of XP to be awarded. [See here](https://github.com/b5635/the-frozen-north/blob/master/src/nss/inc_xp.nss#L16-L20).
+* quest#_script: This stage, when advanced, activates a script on the NPC speaker.
+* quest#_pc_script: This stage, when advanced, activates a script on the PC. Typically used for special rewards.
 
 As you can see, you can put multiple quest stages. This is mainly used during the dialogue.
 
