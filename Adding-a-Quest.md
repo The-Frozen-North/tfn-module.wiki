@@ -2,7 +2,7 @@ Adding a quest in this module is mainly based around variables. There's two type
 
 ### Journal Editor
 
-For this tutorial we will take a look at the "Rescuing Balinda" quest, which you pick up from Bethany in the lower half of the city core (peninsula).
+For this tutorial we will begin by taking a look at the "Rescuing Balinda" quest, which you pick up from Bethany in the lower half of the city core (peninsula).
 
 Here's a screenshot from the journal editor:
 
