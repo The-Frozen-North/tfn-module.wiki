@@ -34,14 +34,16 @@ As you can see, you can put multiple quest stages. This is mainly used during th
 
 ### Quest Conversation
 
-Here are a few script that work directly with the quest system. All of the # corresponds with the variable targets. For example, dlg_q_chk_atc1 will use quest1's values. In the above example with Bethany, since 
+Here are a few script that work directly with the quest system. All of the # corresponds with the variable targets. For example, `dlg_q_chk_atc2` will use `quest2`'s values. In the above example with Bethany's variables, using `dlg_q_chk_atc2` with "Text Appears When" will only make this dialogue topic appear when the player is on stage 3 of the quest (03_q_rescue).
 
 #### Text Appears When
-* dlg_q_chk_atc#: Only show this if you are CURRENTLY at this given quest stage
-* dlg_q_chk_atc
-*
-*
-*
+* dlg_q_chk_atc#: Only show this branch if you are CURRENTLY at this given quest stage
+* dlg_q_chk_atp#: Only show this branch if you are CURRENTLY at this given quest stage or PAST IT
+* dlg_q_chk_eli#: Only show this branch if you are ONE quest stage BEHIND and ELIGIBLE (meaning you meet the pre-requisite stages, if any). For example, given `03_q_rescue`, you must be at `02_q_rescue` (or the second quest stage)
+# dlg_q_chk_advb#: This one is special, it does a bluff check to see if you can SKIP TWO stages ahead, i.e. go from `01_q_rescue` to `03_q_rescue`. Uses `quest#_bluff_dc` for the bluff DC. If the check is a success, it will advance the quest immediately two stages. If it isn't, then it fall down to the next branch.
+
+#### Actions Taken
+* dlg_q_adv#: Advances the quest to this stage if it hasn't already. Must be within one quest stage.
 
 Now, let's go over the basic dialogues that Bethany has.
 
