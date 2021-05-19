@@ -29,3 +29,20 @@ Here are it's variables. The following are important:
 * quest#_reward_item: Upon reaching this quest stage, the player will be rewarded with an item with the specified ResRef.
 * quest#_reward_xp_level: The target level for this quest. If a player is lower than the target level, more XP will be rewarded and vice versa.
 * quest#_reward_xp_tier: The tier of XP to be awarded. [See here](https://github.com/b5635/the-frozen-north/blob/master/src/nss/inc_xp.nss#L16-L20).
+
+As you can see, you can put multiple quest stages. This is mainly used during the dialogue.
+
+### Quest Conversation
+
+Here are a few script that work directly with the quest system. All of the # corresponds with the variable targets. For example, dlg_q_chk_atc1 will use quest1's values. In the above example with Bethany, since 
+
+#### Text Appears When
+* dlg_q_chk_atc#: Only show this if you are CURRENTLY at this given quest stage
+* dlg_q_chk_atc
+*
+*
+*
+
+Now, let's go over the basic dialogues that Bethany has.
+
+![](https://i.imgur.com/HcKhj0C.png)
