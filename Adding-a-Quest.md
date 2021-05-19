@@ -20,4 +20,10 @@ We will first need to add some variables to the quest giver. Let's open up the a
 You can do this in the area, or on the left pane of the toolset. Once you've found her, right click on her and select `Variables`.
 
 ![](https://i.imgur.com/WYFNSuI.png)
+
 Here are it's variables. The following are important:
+* heartbeat_script: The script with this name will be triggered on the creature's heartbeat. We almost always use this script - `hb_q_talktome` to play a voice emote to notify players if they have a quest stage eligible and/or a quest that is ready to be started.
+* quest#: The quest stage that can be targeted on this NPC (more on this later)
+* quest#_reward_item: Upon reaching this quest stage, the player will be rewarded with an item with the specified ResRef.
+* quest#_reward_xp_level: The target level for this quest. If a player is lower than the target level, more XP will be rewarded and vice versa.
+* quest#_reward_xp_tier: The tier of XP to be awarded. [See here](https://github.com/b5635/the-frozen-north/blob/master/src/nss/inc_xp.nss#L16-L20).
