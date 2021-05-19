@@ -36,7 +36,7 @@ As you can see, you can put multiple quest stages. This is mainly used during th
 
 ### Quest Conversation
 
-Here are a few script that work directly with the quest system. All of the # corresponds with the variable targets. For example, `dlg_q_chk_atc2` will use `quest2`'s values. In the above example with Bethany's variables, using `dlg_q_chk_atc2` with "Text Appears When" will only make this dialogue topic appear when the player is on stage 3 of the quest (03_q_rescue).
+Here are a few scripts that work directly with the quest system. All of the # corresponds with the variable targets. For example, `dlg_q_chk_atc2` will use `quest2`'s values. In the above example with Bethany's variables, using `dlg_q_chk_atc2` with "Text Appears When" will only make this dialogue topic appear when the player is on stage 3 of the quest (03_q_rescue).
 
 #### Text Appears When
 * dlg_q_chk_atc#: Only show this branch if you are CURRENTLY at this given quest stage
