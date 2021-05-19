@@ -1,1 +1,1 @@
-null
+Adding a quest in this module is mainly based around variables. There's two types of quests: Regular quests and bounties. Basically, quests can only be done once while bounties are repeatable and reset after some time they are completed.
