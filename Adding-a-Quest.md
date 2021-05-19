@@ -1,5 +1,7 @@
 Adding a quest in this module is mainly based around variables. There's two types of quests: Regular quests and bounties. Basically, quests can only be done once while bounties are repeatable and reset after some time they are completed.
 
+### Journal Editor
+
 For this tutorial we will take a look at the "Rescuing Balinda" quest, which you pick up from Bethany in the lower half of the city core (peninsula).
 
 Here's a screenshot from the journal editor:
