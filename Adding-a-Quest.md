@@ -1,4 +1,4 @@
-Adding a quest in this module is mainly based around variables. There's two types of quests: Regular quests and bounties. Basically, quests can only be done once while bounties are repeatable and reset after some time they are completed.
+Adding a quest in this module is mainly based around variables. No scripting knowledge is required! There's two types of quests: Regular quests and bounties. Basically, quests can only be done once while bounties are repeatable and reset after some time they are completed.
 
 ### Journal Editor
 
@@ -48,3 +48,13 @@ Here are a few script that work directly with the quest system. All of the # cor
 Now, let's go over the basic dialogues that Bethany has.
 
 ![](https://i.imgur.com/HcKhj0C.png)
+
+In this example, "Balinda is resting at home..." will be the only dialogue showing IF the player is on stage 3 of the rescue quest `03_q_rescue`. Look at the "Text Appears When" part and link it with the variables above. Basically, the quest is finished and already turned in.
+
+![](https://i.imgur.com/yLzBxwY.png)
+
+In this example, "I'm glad to see you are safe!..." will show IF the player is on stage 2 of the rescue quest `02_q_rescue`. This is the stage where the quest is turned in. Look at the "Text Appears When" part, same deal with the variables. Which is continued below in the dialogue chain...
+
+![](https://i.imgur.com/I9mukrW.png)
+
+As you can see, something happens when this dialogue is spoken. Look at the "Actions Taken" part. This will advance the quest from stage two to stage 3 (quest complete), give the player XP dependent on the level and tier, as well as reward them with an item with the resref `nw_aarcl004` (or in other words, chainmail!)
