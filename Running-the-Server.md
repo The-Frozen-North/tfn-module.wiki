@@ -49,6 +49,11 @@ services:
         ports:
             - "<PORT OF CHOICE>:<PORT OF CHOICE>/udp"
 ```
+
+If you want to whitelist public DM cd keys, add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/override` for production server functionality.
+
+The entirety of the server folder and the override have gitignore rules to make sure these secrets are never committed. **Obviously, if you plan on committing this to an online repo, make double sure that these secrets aren't exposed.**
+
 Finally, execute `run_server.bat` to start the docker instance for the server.
 
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
