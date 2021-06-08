@@ -22,7 +22,7 @@ Before running the production server, you will need to execute `update_server.ba
 Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
 
 ```
-NWN_PORT=5121
+NWN_PORT=<PORT OF CHOICE>
 NWN_PUBLICSERVER=1
 NWN_SERVERNAME=<NAME OF SERVER>
 ```
@@ -47,7 +47,7 @@ services:
             - ${PWD-.}/:/nwn/home
             - ${PWD-.}/logs:/nwn/data/bin/linux-x86/logs.0
         ports:
-            - "5121:5121/udp"
+            - "<PORT OF CHOICE>:<PORT OF CHOICE>/udp"
 ```
 Finally, execute `run_server.bat` to start the docker instance for the server.
 
