@@ -30,25 +30,25 @@ Also, create a text file in `server/config` and call it `nwserver.env`. Add thes
 
 Next, create a text file in `server` and call it `docker-compose.yml`. Add the following lines (pulled from the dev yml files):
 
-> version: "3.7"
+`version: "3.7"`
 
-> services:
->     tfn-server:
->         hostname: tfn_server
->         container_name: tfn_server
->         image:  nwnxee/unified:519ec3c
->         env_file:            
->             - ${PWD-.}/config/common.env
->             - ${PWD-.}/config/nwserver.env
->         restart: unless-stopped
->         stdin_open: true
->         tty: true
->         volumes:
->             - ${PWD-.}/logs:/nwn/run/logs.0
->             - ${PWD-.}/:/nwn/home
->             - ${PWD-.}/logs:/nwn/data/bin/linux-x86/logs.0
->         ports:
->             - "5121:5121/udp"
+`services:`
+    `tfn-server:`
+        `hostname: tfn_server`
+        `container_name: tfn_server`
+        `image:  nwnxee/unified:519ec3c`
+        `env_file:            `
+            `- ${PWD-.}/config/common.env`
+            `- ${PWD-.}/config/nwserver.env`
+        `restart: unless-stopped`
+        `stdin_open: true`
+        `tty: true`
+        `volumes:`
+            `- ${PWD-.}/logs:/nwn/run/logs.0`
+            `- ${PWD-.}/:/nwn/home`
+            `- ${PWD-.}/logs:/nwn/data/bin/linux-x86/logs.0`
+        `ports:`
+            `- "5121:5121/udp"`
 
 Finally, execute `run_server.bat` to start the docker instance for the server.
 
