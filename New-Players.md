@@ -53,3 +53,9 @@
 * Mounted Combat is required to attack while mounted.
 * Additionally, Mounted Archery is required to use range attacks while mounted.
 * Whenever you take damage while mounted, you must make a ride check vs. 10 + damage/3 or be knocked down for one round.
+
+## Housing
+![](https://i.imgur.com/vdeRk2Z.png)
+* You can purchase houses in Neverwinter by looking around for vacant houses and interacting with the door.
+* There are three tiers of houses, each with their own features, costs, storage capabilities, etc.
+* You can only have one house per CD key. All of your characters under the same CD key will be able to use the house.
