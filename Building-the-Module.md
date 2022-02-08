@@ -1,6 +1,9 @@
 Please note that I developed this using Windows 10, so the instructions and batch file will be for that.
 
 ## Building
+
+**IMPORTANT: Do not run this before committing any changes you have made, as you may lose them!**
+
 Building the module is relatively simple - just run `nasher_install.bat`. This will be located in the root of your repository. You can access it in GitHub Desktop by going to `Repository > Show in Explorer`, or pressing `Control + Shift + F (Command + Shift + F on a Mac)`
 
 ![](https://i.imgur.com/i6JimGa.png)
