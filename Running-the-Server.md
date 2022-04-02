@@ -21,8 +21,6 @@ Run `run_server_dev.bat` to start the server.
 ### Running the Production Server
 **Make sure you have executed** `run_server_dev_seed.bat` **at least once before running the following .bat file.**
 
-Before running the production server, you will need to execute `update_server.bat` at least once to copy over the files needed. Do this after any time you have updated the module and wish to see it's changes. 
-
 Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
 
 ```
@@ -39,7 +37,7 @@ services:
     tfn-server:
         hostname: tfn_server
         container_name: tfn_server
-        image:  nwnxee/unified:519ec3c
+        image:  nwnxee/unified:<REPLACE FROM docker-compose-dev.yml>
         env_file:            
             - ${PWD-.}/config/common.env
             - ${PWD-.}/config/nwserver.env
@@ -54,6 +52,6 @@ services:
             - "<PORT OF CHOICE>:<PORT OF CHOICE>/udp"
 ```
 
-Finally, execute `run_server.bat` to start the docker instance for the server.
+Finally, execute `run_server.bat` to start the docker instance for the server. It will automatically build the module, copy the appropriate files and run the server.
 
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
