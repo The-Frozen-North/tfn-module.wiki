@@ -4,7 +4,7 @@ This is assuming Windows 10.
 [Docker](https://docs.docker.com/docker-for-windows/install/)
 
 ## Before Running the Server
-Make sure you that you have executed 'install.bat' to build the module before continuing.
+Make sure you that you have executed 'nasher_install.bat' to build the module before continuing.
 
 ### Seeding the Treasures and Spawns
 You **must** execute `run_server_dev_seed.bat` to create the needed database tables. The server will shut down if it does not detect if the databases are complete. Note: it takes about 5-10 minutes to finish it, so wait until the docker says the server has "exited" before closing it.
