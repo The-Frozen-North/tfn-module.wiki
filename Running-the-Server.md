@@ -6,9 +6,6 @@ This is assuming Windows 10.
 ## Before Running the Server
 Make sure you that you have executed 'nasher_install.bat' to build the module before continuing.
 
-### Seeding the Treasures and Spawns
-You **must** execute `run_server_dev_seed.bat` to create the needed database tables. The server will shut down if it does not detect if the databases are complete. Note: it takes about 5-10 minutes to finish it, so wait until the docker says the server has "exited" before closing it.
-
 ### Developer Functionality and DM whitelisting
 If you want to whitelist public DM cd keys, add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/override` for production server functionality.
 
