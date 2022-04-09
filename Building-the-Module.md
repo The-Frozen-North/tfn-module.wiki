@@ -35,7 +35,7 @@ Next, right click on the shortcut and click on "Properties". We will need to mod
 
 ![](https://i.imgur.com/dzdJJ4K.png)
 
-Currently, it is just the path to the toolset.
+Currently, it is just the path to the toolset. Make sure it is pointing to your NWN folder where "nwtoolset.exe" is located.
 
 `"C:\Program Files (x86)\Steam\steamapps\common\Neverwinter Nights\bin\win32\nwtoolset.exe"`.
 
@@ -44,6 +44,10 @@ We will need to add an argument that points it to the GitHub repository, like so
 `"C:\Program Files (x86)\Steam\steamapps\common\Neverwinter Nights\bin\win32\nwtoolset.exe" -userdirectory "C:\Users\b11\Documents\GitHub\the-frozen-north"`
 
 Always use the shortcut you have created to start the toolset when editing this project, otherwise it won't see it.
+
+Next, setup your nasher environment variable:
+
+![](https://i.imgur.com/ByZUdvM.png)
 
 ## Running the Toolset
 You should be able to see "and_the_Wailing_Death" when you run the toolset.
