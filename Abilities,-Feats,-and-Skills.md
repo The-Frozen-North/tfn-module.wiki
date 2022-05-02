@@ -25,12 +25,6 @@
 ### Weapon Focus/Weapon Specialization Unarmed Strikes
 * Now applies to creature attacks.
 
-### Mounted Combat
-* Required to attack while mounted.
-
-### Mounted Archery
-* Required to do range attacks while mounted.
-
 # Skills
 
 ### Bluff
