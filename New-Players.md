@@ -50,7 +50,7 @@
 ## Horses
 * Horse summoning stones can be bought at a stables outside of Neverwinter, providing quick travel.
 * Horses cannot be summoned in combat, and the following cannot be used while mounted: traps, lockpicking, stealth, and pickpocketing.
-* When mounted, 30% spell failure, -4 AC, and -2 AB is applied (doesn't stack with the penalty with ranged weapons). The spell failure can be reduced by more ranks in the Ride skill.
+* When mounted, 30% spell failure, -2 AC, and -1 AB is applied due to size (doesn't stack with the penalty with ranged weapons). The spell failure can be reduced by more ranks in the Ride skill.
 
 ## Housing
 ![](https://i.imgur.com/vdeRk2Z.png)
