@@ -52,5 +52,4 @@
 * Players are immune to pick pocket.
 
 ## Ride
-* Used to prevent yourself from being knocked down while mounted.
-* Taking damage while mounted will make you do a Ride skill check: Ride skill + d20 vs 10 + Damage Done / 3
+* 30% spell failure while mounted. Spell failure reduced by 10% for every 5 ranks of the Ride skill.
