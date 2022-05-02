@@ -50,9 +50,7 @@
 ## Horses
 * Horse summoning stones can be bought at a stables outside of Neverwinter, providing quick travel.
 * Horses cannot be summoned in combat, and the following cannot be used while mounted: traps, lockpicking, stealth, and pickpocketing.
-* Mounted Combat is required to attack while mounted.
-* Additionally, Mounted Archery is required to use range attacks while mounted.
-* Whenever you take damage while mounted, you must make a ride check vs. 10 + damage/3 or be knocked down for one round.
+* When mounted, 30% spell failure, -4 AC, and -2 AB is applied (doesn't stack with the penalty with ranged weapons). The spell failure can be reduced by more ranks in the Ride skill.
 
 ## Housing
 ![](https://i.imgur.com/vdeRk2Z.png)
