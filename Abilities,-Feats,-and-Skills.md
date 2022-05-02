@@ -53,3 +53,4 @@
 
 ## Ride
 * 30% spell failure while mounted. Spell failure reduced by 10% for every 5 ranks of the Ride skill.
+* Mount speed is influenced by this skill.
