@@ -18,11 +18,6 @@ Any significant spell changes will be described here.
 ## Flame Weapon and Darkfire
 * These are now damage bonuses instead of on-hit. Flame weapon starts at d4 fire damage, Darkfire starts at d6 fire damage and scales every six levels.
 
-## Invisibility
-* Invisibility spells now last in rounds and have a diminishing return, capped at 25%. This is cleared on rest. 
-* The concealment from improved invisibility will still last in turns and is always applied. 
-* Invisibility sphere ignores this rule, but only lasts 1 round for every 3 caster levels.
-
 ## Greater Sanctuary
 * Now lasts in rounds and have a diminishing return, capped at 25%. This is cleared on rest.
 
