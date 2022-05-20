@@ -2,7 +2,7 @@
 
 Welcome to **The Frozen North** Wiki!
 
-This is a PW Action server capped at level 12, with an aim to keep class and spell changes to a minimal - done with an effort by meticulously balancing items and encounters accordingly while keeping things challenging! We aim to be distinct from the other servers by being a low level, low magic server that is actually action without any enforceable RP or RP rules. That's right, a one of a kind _low level action_ server!
+This is a persistent world capped at level 12, with an aim to keep class and spell changes to a minimal - done with an effort by meticulously balancing items and encounters accordingly while keeping things challenging! We aim to be distinct from the other servers by being a low level, low magic server that is actually action without any enforceable RP or RP rules. That's right, a one of a kind _low level action_ server!
 
 The server is hosted 24/7. Look for "The Frozen North" in the server column.
 
