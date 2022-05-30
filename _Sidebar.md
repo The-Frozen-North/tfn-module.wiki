@@ -18,3 +18,7 @@
 * [Adding an Area](https://github.com/b5635/the-frozen-north/wiki/Adding-an-Area)
 * [Adding an Quest](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Quest)
 * [Adding a Random Event](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Random-Event)
+
+### Dungeon Master's Guide
+* [Creating Enemies](https://github.com/b5635/the-frozen-north/wiki/Creating-Enemies)
+* [Rewarding Players](https://github.com/b5635/the-frozen-north/wiki/Rewarding-Players)
