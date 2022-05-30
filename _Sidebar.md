@@ -7,6 +7,11 @@
 * [Class Changes](https://github.com/b5635/the-frozen-north/wiki/Class-Changes)
 * [Spell Changes](https://github.com/b5635/the-frozen-north/wiki/Spell-Changes)
 
+### Dungeon Master's Guide
+* [Disabled Actions](https://github.com/b5635/the-frozen-north/wiki/Disabled-Actions)
+* [Creating Creatures](https://github.com/b5635/the-frozen-north/wiki/Creating-Creatures)
+* [Rewarding Players](https://github.com/b5635/the-frozen-north/wiki/Rewarding-Players)
+
 ### Builder's Guide
 * [Vision](https://github.com/b5635/the-frozen-north/wiki/Vision)
 * [License](https://github.com/b5635/the-frozen-north/wiki/License)
@@ -18,8 +23,3 @@
 * [Adding an Area](https://github.com/b5635/the-frozen-north/wiki/Adding-an-Area)
 * [Adding an Quest](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Quest)
 * [Adding a Random Event](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Random-Event)
-
-### Dungeon Master's Guide
-* [Disabled Actions](https://github.com/b5635/the-frozen-north/wiki/Disabled-Actions)
-* [Creating Creatures](https://github.com/b5635/the-frozen-north/wiki/Creating-Creatures)
-* [Rewarding Players](https://github.com/b5635/the-frozen-north/wiki/Rewarding-Players)
