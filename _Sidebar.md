@@ -20,5 +20,6 @@
 * [Adding a Random Event](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Random-Event)
 
 ### Dungeon Master's Guide
+* [Disabled Actions](https://github.com/b5635/the-frozen-north/wiki/Disabled-Actions)
 * [Creating Creatures](https://github.com/b5635/the-frozen-north/wiki/Creating-Creatures)
 * [Rewarding Players](https://github.com/b5635/the-frozen-north/wiki/Rewarding-Players)
