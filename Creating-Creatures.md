@@ -1,0 +1,1 @@
+You can't create creatures from the standard palette as they do not have the proper scripts/balance and are thus disabled. Only creatures the the custom palette can be used.
