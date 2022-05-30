@@ -20,5 +20,5 @@
 * [Adding a Random Event](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Random-Event)
 
 ### Dungeon Master's Guide
-* [Creating Enemies](https://github.com/b5635/the-frozen-north/wiki/Creating-Enemies)
+* [Creating Creatures](https://github.com/b5635/the-frozen-north/wiki/Creating-Creatures)
 * [Rewarding Players](https://github.com/b5635/the-frozen-north/wiki/Rewarding-Players)
