@@ -1,1 +1,1 @@
-Creating creatures are a little different in this PW. For example, you can't create creatures from the standard palette as they do not have the proper scripts/balance and are thus disabled. Only creatures the the custom palette can be used.
+Creating creatures are a little different in this PW. For example, you can't create creatures from the standard palette as they do not have the proper scripts/balance and are thus disabled. Only creatures from the custom palette can be used.
