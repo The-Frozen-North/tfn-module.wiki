@@ -25,7 +25,7 @@ The above is how encounters are set.
 - random#: The resref of the encounter object to use
 - random#_spawns: The average amount of creatures to spawn. This is random - for example, if there are 10, then when an area is initialized/refreshed there will be between 7-13 or something like that.
 - random#_ambush_size: The exact number of creatures to spawn from an ambush. TODO: Fallback to max/min creatures to determine random spawns if not set
-- ambush: If set to 1, this area has the chance of causing resting ambushes. Only random1-random6 entries are used for creating ambushes. Do not skip a number when setting spawns! i.e. don't do random1, random2, and skip to random5
+- ambush: If set to 1, this area has the chance of causing resting ambushes. **Only random1-random6 entries are used for creating ambushes.** NOTE: Do not skip a number when setting spawns! i.e. don't do random1, random2, and skip to random5
 
 There are special creatures that marks locations as spawn points. They will be deleted when a server starts, but their location will be used to generate places where creatures will spawn.
 
