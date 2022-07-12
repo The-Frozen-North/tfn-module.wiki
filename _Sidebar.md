@@ -23,3 +23,4 @@
 * [Adding an Area](https://github.com/b5635/the-frozen-north/wiki/Adding-an-Area)
 * [Adding a Quest](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Quest)
 * [Adding a Random Event](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Random-Event)
+* [Encounters and Spawns](https://github.com/b5635/the-frozen-north/wiki/Encounters-and-Spawns)
