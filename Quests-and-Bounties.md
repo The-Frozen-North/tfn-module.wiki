@@ -47,6 +47,8 @@ Here are a few scripts that work directly with the quest system. All of the # co
 #### Actions Taken
 * dlg_q_adv#: Advances the quest to this stage if it hasn't already. Must be within one quest stage.
 
+NOTE: Script numbers will be deprecated one day when I get around to doing a pass. NWN:EE has added script params that you can pass in through dialogue. You can just use dlg_q_chk_atp and pass in `quest_target: 1`. It's much cleaner.
+
 Now, let's go over the basic dialogues that Bethany has.
 
 ![](https://i.imgur.com/HcKhj0C.png)
