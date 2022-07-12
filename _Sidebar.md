@@ -21,5 +21,5 @@
 * [Running the Server](https://github.com/b5635/the-frozen-north/wiki/Running-the-Server)
 * [Contributing](https://github.com/b5635/the-frozen-north/wiki/Contributing)
 * [Adding an Area](https://github.com/b5635/the-frozen-north/wiki/Adding-an-Area)
-* [Adding an Quest](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Quest)
+* [Adding a Quest](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Quest)
 * [Adding a Random Event](https://github.com/b5635/the-frozen-north/wiki/Adding-a-Random-Event)
