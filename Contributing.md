@@ -14,3 +14,7 @@ Credit goes to Pomprant for the map.
 Flowchart of current areas on module: [https://docs.google.com/drawings/d/1vxVoXEqPowevne-1iNH4RdN03c_OQUTPa3u20c_z-nU/edit?usp=sharing](https://docs.google.com/drawings/d/1vxVoXEqPowevne-1iNH4RdN03c_OQUTPa3u20c_z-nU/edit?usp=sharing)
 
 I'd also appreciate if you wanted to take a look at the current areas and adjust it, whether it is treasure placement, enemies, placeables, etc.
+
+### Underdark
+
+Logg-y has came up with an amazing plan/draft for the Underdark, some of which are being actioned right now. It gives a lot of perspective and insight on how we can make it more lively and interesting, as well as plot points we can take from HotU. [https://docs.google.com/document/d/17tFGyODtAtXHEsJa3Hcp4CKLApmL0_5XsUOrerBfgMg/edit](Read it here.)
