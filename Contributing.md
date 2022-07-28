@@ -18,3 +18,7 @@ I'd also appreciate if you wanted to take a look at the current areas and adjust
 ### Underdark
 
 Logg-y has came up with an amazing plan/draft for the Underdark, some of which are being actioned right now. It gives a lot of perspective and insight on how we can make it more lively and interesting, as well as plot points we can take from HotU. [Read it here.](https://docs.google.com/document/d/17tFGyODtAtXHEsJa3Hcp4CKLApmL0_5XsUOrerBfgMg/edit)
+
+### Pre-Underdark Changes
+
+[https://docs.google.com/document/d/1hm5JA7b6IUY5d6JQ_vL3LKKrGZa68l7tYcGhSvjPpd0/edit](https://docs.google.com/document/d/1hm5JA7b6IUY5d6JQ_vL3LKKrGZa68l7tYcGhSvjPpd0/edit)
