@@ -2,12 +2,6 @@ This page outlines
 
 All documents are public and lives in this [Google Drive Folder](https://drive.google.com/drive/folders/1cdoZN3XQZU0DmeYPZMyujKibTzq1lkUw?usp=sharing). It has commenting permissions enabled, so please feel free to leave suggestions, comments, feedback, criticism, etc. If you want editor access so you can modify or add new items, please reach out to me on Discord and I'll set you up.
 
-Also, please know that I am very, very open to ideas and in fact a lot of the issues and stories added have been suggested and even implemented by players. So don't be shy and put in an issue - I'll be happy to discuss if we can implement it and how! Better yet, even show you how.
-
-If you are a novice builder, that is okay as well. I would be totally up for mentoring newbies and showing them around the toolset!
-
-Anyways, here is some of the stuff we need to get done:
-
 ## Areas
 ![](https://cdn.discordapp.com/attachments/738783563012505651/744983065209602098/unknown.png)
 
