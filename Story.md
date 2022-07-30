@@ -7,7 +7,7 @@ All documents are public and lives in this [Google Drive Folder](https://drive.g
 
 Credit goes to Pomprant for the map.
 
-Flowchart of current areas on module: [https://docs.google.com/drawings/d/1vxVoXEqPowevne-1iNH4RdN03c_OQUTPa3u20c_z-nU/edit?usp=sharing](https://docs.google.com/drawings/d/1vxVoXEqPowevne-1iNH4RdN03c_OQUTPa3u20c_z-nU/edit?usp=sharing)
+Flowchart of current areas on module: [https://docs.google.com/drawings/d/1vxVoXEqPowevne-1iNH4RdN03c_OQUTPa3u20c_z-nU/edit?usp=sharing](https://docs.google.com/drawings/d/1vxVoXEqPowevne-1iNH4RdN03c_OQUTPa3u20c_z-nU/edit?usp=sharing). Has comments enabled and I encourage it :)
 
 I'd also appreciate if anyone wanted to take a look at the current areas and adjust it, whether it is treasure placement, enemies, placeables, etc.
 
