@@ -20,7 +20,6 @@
 * [Building the Module](https://github.com/b5635/the-frozen-north/wiki/Building-the-Module)
 * [First Contribution](https://github.com/b5635/the-frozen-north/wiki/First-Contribution)
 * [Running the Server](https://github.com/b5635/the-frozen-north/wiki/Running-the-Server)
-* [Contributing](https://github.com/b5635/the-frozen-north/wiki/Contributing)
 * [Adding an Area](https://github.com/b5635/the-frozen-north/wiki/Adding-an-Area)
 * [Quests and Bounties](https://github.com/b5635/the-frozen-north/wiki/Quests-and-Bounties)
 * [Random Events](https://github.com/b5635/the-frozen-north/wiki/Random-Events)
