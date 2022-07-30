@@ -22,3 +22,7 @@ Logg-y has came up with an amazing plan/draft for the Underdark, some of which a
 ### The War with Luskan
 
 [https://docs.google.com/document/d/18hSCbJKOR-LRsrUmdxdnbKhpueTBserl_sm4b12e5RU/edit#](https://docs.google.com/document/d/18hSCbJKOR-LRsrUmdxdnbKhpueTBserl_sm4b12e5RU/edit#)
+
+### Highcliff and the Surrounding Areas
+
+[https://docs.google.com/document/d/1b_4S-O3hBbDrMUltQ1XNMoBcRswMzC9jFfGpBb35E5E/edit#heading=h.e9qsakl4htg0](https://docs.google.com/document/d/1b_4S-O3hBbDrMUltQ1XNMoBcRswMzC9jFfGpBb35E5E/edit#heading=h.e9qsakl4htg0)
