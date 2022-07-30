@@ -18,3 +18,7 @@ Logg-y has came up with an amazing plan/draft for the Underdark, some of which a
 ### Pre-Underdark Changes
 
 [https://docs.google.com/document/d/1DfySXtdf42kkbInJDghzqyX2zD6cJmQw9HMT3UO8eSY/edit?usp=sharing](https://docs.google.com/document/d/1DfySXtdf42kkbInJDghzqyX2zD6cJmQw9HMT3UO8eSY/edit?usp=sharing)
+
+### The War with Luskan
+
+[https://docs.google.com/document/d/18hSCbJKOR-LRsrUmdxdnbKhpueTBserl_sm4b12e5RU/edit#](https://docs.google.com/document/d/18hSCbJKOR-LRsrUmdxdnbKhpueTBserl_sm4b12e5RU/edit#)
