@@ -26,3 +26,7 @@ Logg-y has came up with an amazing plan/draft for the Underdark, some of which a
 ### Highcliff and the Surrounding Areas
 
 [https://docs.google.com/document/d/1b_4S-O3hBbDrMUltQ1XNMoBcRswMzC9jFfGpBb35E5E/edit#heading=h.e9qsakl4htg0](https://docs.google.com/document/d/1b_4S-O3hBbDrMUltQ1XNMoBcRswMzC9jFfGpBb35E5E/edit#heading=h.e9qsakl4htg0)
+
+### Waterdeep, Undermountain, and Infinite Dungeons
+
+[https://docs.google.com/document/d/1pWedd9V901r5Ad6P4l1boVEYnc7SZVGRCvZLRlkB4Nw/edit#heading=h.e0j83tvc953v](https://docs.google.com/document/d/1pWedd9V901r5Ad6P4l1boVEYnc7SZVGRCvZLRlkB4Nw/edit#heading=h.e0j83tvc953v)
