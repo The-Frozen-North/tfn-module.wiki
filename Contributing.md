@@ -1,1 +1,0 @@
-Well, for starters, you can take a look at the [issues](https://github.com/b5635/the-frozen-north/issues) and see if there's any you want to hammer out. I highly suggest beginning from [Getting Started](https://github.com/b5635/the-frozen-north/wiki/Getting-Started), as it has a lot of useful information about workflow and GitHub.
