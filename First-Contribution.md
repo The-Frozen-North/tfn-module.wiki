@@ -1,6 +1,10 @@
 This picks up from [Getting Started](https://github.com/b5635/the-frozen-north/wiki/Getting-Started) and [Building the Module](https://github.com/b5635/the-frozen-north/wiki/Building-the-Module). If you haven't read or followed the instructions in those pages, please do so before continuing.
 
-Also, please have a goal in mind when contributing. It can be something like adding placeables and decoration to the city core, revamping the roads of Neverwinter, etc. You can also get an idea of what to work on by taking a look at the [issues](https://github.com/b5635/the-frozen-north/issues).
+Also, please have a goal in mind when contributing. It can be something like adding placeables and decoration to the city core, revamping the roads of Neverwinter, your very own quest, etc. You can also get an idea of what to work on by taking a look at the [issues](https://github.com/b5635/the-frozen-north/issues).
+
+For starters, you can take a look at the [issues](https://github.com/b5635/the-frozen-north/issues) and see if there's any you want to hammer out. I highly suggest looking at [Story](https://github.com/b5635/the-frozen-north/wiki/Story) page as well to get an overview of what will be implemented story and campaign wise.
+
+Also, please know that I am very, very open to ideas and in fact a lot of the issues and stories added have been suggested and even implemented by players. So don't be shy and put in an issue - I'll be happy to discuss how it can be developed!
 
 ## Updating your Repository
 Because the repository you have is a fork, it is not automatically updated or synced with the latest one. Always make sure it is updated before starting a branch. Here's the command to merge the upstream: `Branch > Merge into Current Branch`, or by pressing `Control + Shift + M (Command + Shift + M on a Mac)`
