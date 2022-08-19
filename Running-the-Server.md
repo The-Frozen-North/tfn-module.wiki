@@ -47,7 +47,47 @@ services:
             - ${PWD-.}/logs:/nwn/data/bin/linux-x86/logs.0
         ports:
             - "<PORT OF CHOICE>:<PORT OF CHOICE>/udp"
+   influxdb:
+        hostname: influxdb
+        image: influxdb:1.7
+        restart: unless-stopped
+        env_file: ${PWD-.}/config/influxdb.env
+        ports:
+        - '8086:8086/tcp'
+        - '8089:8089/udp'
+        volumes:
+        - influxdb:/var/lib/influxdb
+   grafana:
+        hostname: grafana
+        image: grafana/grafana:6.0.1
+        restart: unless-stopped
+        depends_on:
+        - influxdb
+        env_file: ${PWD-.}/config/grafana.env
+        ports:
+        - '3000:3000/tcp'
+        volumes:
+        - ./grafana-provisioning:/etc/grafana/provisioning
+        - grafana:/var/lib/grafana
+volumes:
+  influxdb:
+  grafana:
 ```
+
+### InfluxDB/Grafana
+
+These are not needed to run the server, but offer some profiling functionality which can be interesting and useful.
+
+Make a copy of `/config/grafana-template.env`, and save it as just `grafana.env`. Edit the contents of this with a password to log into Grafana.
+
+Make a copy of `/config/influxdb-template.env`, and save it as just `influxdb.env`. 
+
+Make a copy of `/grafana-provisioning/datasources/nwn.yml.template`, and remove the `.template` on the end of the file name. Edit the contents of this with InfluxDB passwords. Edit this file to contain the INFLUXDB_USER and INFLUXDB_USER_PASSWORD set in `influxdb.env`.
+
+If all goes well, connecting to Grafana can be done by connecting to `https://<your server's IP address>:3000`, and entering the password set in `grafana.env`.
+
+
+### Conclusion
 
 Finally, execute `run_server.bat` to start the docker instance for the server. It will automatically build the module, copy the appropriate files and run the server.
 
