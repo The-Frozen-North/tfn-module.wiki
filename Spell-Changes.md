@@ -5,6 +5,7 @@ Any significant spell changes will be described here.
 * Weapon buff spells work with range weapons, ammunition, and gloves and do not stack with each other.
 * Damage shield spells do not stack.
 * Magic Vestment, Greater Magic Weapon, and Divine Favor now progresses every 4 levels.
+* Only one of the level 2 ability buffs (Bull's Strength, Cat's Grace, Endurance, Fox's Cunning, Owl's Wisdom, Eagle's Splendor) can be active per character at once. The exception are those cast by the Harper Scout and Blackguard class feats, which will stack if they are cast first.
 
 ## Bigby's Forceful Hand
 * Strength modifier is now 9.
