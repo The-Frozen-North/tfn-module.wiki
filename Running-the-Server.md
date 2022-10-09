@@ -2,6 +2,8 @@ This is assuming Windows 10.
 
 ## Pre-requisites
 [Docker](https://docs.docker.com/docker-for-windows/install/)
+The scripts here assume docker-compose standalone. For Windows, this seemingly can be installed with the installer, but for Linux, see [here](https://docs.docker.com/compose/install/other/#install-compose-standalone).
+Simply running `sudo apt-get install docker-compose` apparently installs a version that is old and lacks the necessary functionality for these compose files.
 
 ## Before Running the Server
 Make sure you that you have executed 'nasher_install.bat' to build the module before continuing.
