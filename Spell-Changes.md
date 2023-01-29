@@ -20,6 +20,9 @@ Any significant spell changes will be described here.
 * Does not stack. If one buff is added, all others are removed.
 * Only one Magic Vestment armor type can be active at a time. 
 
+## Prayer and Battletide
+* Does not stack with each other.
+
 ## Flame Weapon and Darkfire
 * These are now damage bonuses instead of on-hit. Flame weapon starts at d4 fire damage, Darkfire starts at d6 fire damage and scales every six levels.
 
