@@ -14,7 +14,11 @@ Any significant spell changes will be described here.
 * One level 9 or higher target can be affected.
 
 ## Divine Favor and Divine Power
-* Does not stack with each other. 
+* Does not stack with each other.
+
+## Shield of Faith, Protection from Alignment, Magic Circle against Alignment, Magic Vestment (Armor), Magic Vestment (Shield)
+* Does not stack. If one buff is added, all others are removed.
+* Only one Magic Vestment armor type can be active at a time. 
 
 ## Flame Weapon and Darkfire
 * These are now damage bonuses instead of on-hit. Flame weapon starts at d4 fire damage, Darkfire starts at d6 fire damage and scales every six levels.
