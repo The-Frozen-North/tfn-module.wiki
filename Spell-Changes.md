@@ -4,6 +4,7 @@ Any significant spell changes will be described here.
 * Area of effect spells do not stack. However, they may overlap if they are not placed on top of each other.
 * Weapon buff spells work with range weapons, ammunition, and gloves, but does not stack with each other.
 * Damage shield spells do not stack.
+* Divine Favor, Greater Magic Weapon, Magic Vestment scales at every 4 levels instead of every 3
 * Only one of the level 2 ability buffs (Bull's Strength, Cat's Grace, Endurance, Fox's Cunning, Owl's Wisdom, Eagle's Splendor) can be active per character at once. The exception are those cast by the Harper Scout and Blackguard class feats, which will stack if they are cast first.
 
 ### Aid and Bless
