@@ -20,9 +20,8 @@ Any significant spell changes will be described here.
 ### Divine Favor, Divine Power, Prayer, Battletide
 * Does not stack. If one buff is added, all others are removed.
 
-### Shield of Faith, Protection from Alignment, Magic Circle against Alignment, Magic Vestment (Armor), Magic Vestment (Shield)
+### Shield of Faith, Magic Vestment (Armor), Magic Vestment (Shield)
 * Does not stack. If one buff is added, all others are removed.
-* Only one Magic Vestment armor type can be active at a time. 
 
 ### Flame Weapon and Darkfire
 * Triggers 25% of the time on hit.
