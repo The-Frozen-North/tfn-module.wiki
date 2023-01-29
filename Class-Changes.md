@@ -1,7 +1,7 @@
 Any significant class changes will be described here.
 
 ## Champion of Torm
-* Divine wrath now lasts half a turn per charisma modifier.
+* Divine wrath now lasts half a turn per charisma modifier. (TODO: Make this a class quest for this functionality)
 
 ## Sorcerers and Wizards
 * Familiars have been reworked. If you are not satisfied with your familiar, you can change it for free by talking to Eltoora at the Cloaktower in Neverwinter.
