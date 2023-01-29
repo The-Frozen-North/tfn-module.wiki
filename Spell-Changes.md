@@ -33,7 +33,7 @@ Any significant spell changes will be described here.
 * These are now damage bonuses instead of on-hit. Flame weapon starts at d4 fire damage, Darkfire starts at d6 fire damage and scales every six levels.
 
 ## Greater Sanctuary
-* Now lasts in rounds and have a diminishing return, capped at 25%. This is cleared on rest.
+* Now lasts in rounds and has a diminishing return, capped at 25%. This is cleared on rest.
 
 ## Knock
 * Ability Modifier + Spell Level + Spell Focus + d20 vs Unlock DC.
