@@ -17,8 +17,8 @@ Any significant spell changes will be described here.
 ### Circle of Death
 * One level 9 or higher target can be affected.
 
-### Divine Favor and Divine Power
-* Does not stack with each other.
+### Divine Favor, Divine Power, Prayer, Battletide
+* Does not stack. If one buff is added, all others are removed.
 
 ### Shield of Faith, Protection from Alignment, Magic Circle against Alignment, Magic Vestment (Armor), Magic Vestment (Shield)
 * Does not stack. If one buff is added, all others are removed.
