@@ -2,9 +2,8 @@ Any significant spell changes will be described here.
 
 ## General
 * Area of effect spells do not stack. However, they may overlap if they are not placed on top of each other.
-* Weapon buff spells work with range weapons, ammunition, and gloves and do not stack with each other.
+* Weapon buff spells work with range weapons, ammunition, and gloves, but does not stack with each other.
 * Damage shield spells do not stack.
-* Magic Vestment, Greater Magic Weapon, and Divine Favor now progresses every 4 levels.
 * Only one of the level 2 ability buffs (Bull's Strength, Cat's Grace, Endurance, Fox's Cunning, Owl's Wisdom, Eagle's Splendor) can be active per character at once. The exception are those cast by the Harper Scout and Blackguard class feats, which will stack if they are cast first.
 
 ### Aid and Bless
@@ -25,8 +24,7 @@ Any significant spell changes will be described here.
 * Only one Magic Vestment armor type can be active at a time. 
 
 ### Flame Weapon and Darkfire
-* These are now damage bonuses instead of on-hit. 
-* Flame weapon starts at d4 fire damage, Darkfire starts at d6 fire damage and scales every six levels.
+* Triggers 25% of the time on hit.
 
 ### Greater Sanctuary
 * Now lasts in rounds and has a diminishing return, capped at 25%. This is cleared on rest.
