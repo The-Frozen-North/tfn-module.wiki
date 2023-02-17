@@ -9,8 +9,11 @@
 
 # Feats
 
-### Divine Might, Divine Shield, and Divine Wrath
+### Divine Wrath
 * Now lasts half a turn per charisma modifier. (TODO: Add a quest to get this functionality)
+
+### Divine Might, Divine Shield
+* Now lasts 1 turn, plus Cha mod rounds. (TODO: Add a quest to get this functionality)
 
 ### Hide in Plain Sight
 * There is a 10 second cooldown, which is reduced by 1 second for every level of shadowdancer you have. For example, if you are a 5th level Shadowdancer, Hide in Plain Sight has a cooldown of only 5 seconds.
