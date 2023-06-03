@@ -51,7 +51,7 @@ Any significant spell changes will be described here.
 * Traps will always be shown, regardless of a successful disarm check.
 
 ### True Seeing
-* True sight replaced with +20 to Spot, See Invisibility, and Ultravision
+* True sight replaced with +20 to Spot, Search, See Invisibility, and Ultravision
 * TODO: Immunity to Phantasmal Killer and Weird
 
 ### Polymorph Self
