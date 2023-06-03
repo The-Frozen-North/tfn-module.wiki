@@ -15,7 +15,7 @@ Any significant spell changes will be described here.
 * Strength modifier is now 9.
 
 ### Circle of Death
-* One level 9 or higher target can be affected.
+* Level 9 immunity cap removed.
 
 ### Divine Favor, Divine Power, Prayer, Battletide
 * Does not stack. If one buff is added, all others are removed.
