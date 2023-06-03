@@ -17,4 +17,3 @@ Variables names are case-sensitive.
 | horse           | Integer | If set to 1, allows horses to be ridden in the area |
 | enter_script    | String  | Script that is applied on the area whenever a player enters |
 | refresh_script  | String  | Script that is applied whenever the area refreshes |
-| | |
