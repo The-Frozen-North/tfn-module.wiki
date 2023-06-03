@@ -18,4 +18,3 @@ Variables names are case-sensitive.
 | enter_script    | String  | Script that is applied on the area whenever a player enters |
 | refresh_script  | String  | Script that is applied whenever the area refreshes |
 | | |
-The rest is TODO.
