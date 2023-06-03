@@ -4,8 +4,10 @@ Any significant spell changes will be described here.
 * Area of effect spells do not stack. However, they may overlap if they are not placed on top of each other.
 * Weapon buff spells work with range weapons, ammunition, and gloves, but does not stack with each other.
 * Damage shield spells do not stack.
-* Divine Favor, Greater Magic Weapon, Magic Vestment scales at every 4 levels instead of every 3
-* Only one of the level 2 ability buffs (Bull's Strength, Cat's Grace, Endurance, Fox's Cunning, Owl's Wisdom, Eagle's Splendor) can be active per character at once. The exception are those cast by the Harper Scout and Blackguard class feats, which will stack if they are cast first.
+
+### Bull's Strength, Cat's Grace, Endurance, Fox's Cunning, Owl's Wisdom, Eagle's Splendor
+* Only one can be active per character at once
+* Exception are those cast by the Harper Scout and Blackguard class feats, which will stack if they are cast first.
 
 ### Aid and Bless
 * Does not stack with each other.
@@ -17,6 +19,9 @@ Any significant spell changes will be described here.
 ### Circle of Death
 * Level 9 immunity cap removed.
 
+### Divine Favor
+* Scales every four levels
+
 ### Divine Favor, Divine Power, Prayer, Battletide
 * Does not stack. If one buff is added, all others are removed.
 
@@ -24,10 +29,19 @@ Any significant spell changes will be described here.
 * Does not stack. If one buff is added, all others are removed.
 
 ### Flame Weapon and Darkfire
-* Triggers 25% of the time on hit.
+* Static 1d4 fire damage.
+
+### Darkfire
+* Static 1d6 fire damage.
+
+### Greater Magic Weapon
+* Static +2 enhancement.
 
 ### Greater Sanctuary
 * Now lasts in rounds and has a diminishing return, capped at 25%. This is cleared on rest.
+
+### Magic Vestment
+* Scales every four levels
 
 ### Knock
 * Ability Modifier + Spell Level + Spell Focus + d20 vs Unlock DC.
