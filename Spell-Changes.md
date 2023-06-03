@@ -12,7 +12,7 @@ Any significant spell changes will be described here.
 * Bless does not affect the caster.
 
 ### Bigby's Forceful Hand
-* Strength modifier is now 7.
+* Strength modifier is now 9.
 
 ### Circle of Death
 * One level 9 or higher target can be affected.
