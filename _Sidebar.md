@@ -1,6 +1,6 @@
 ### Player's Guide
 * [Features](https://github.com/b5635/the-frozen-north/wiki/Features)
-* [Rules](https://github.com/b5635/the-frozen-north/wiki/Rules)
+* [Server Rules](https://github.com/b5635/the-frozen-north/wiki/Server-Rules)
 * [New Players and Useful Information](https://github.com/b5635/the-frozen-north/wiki/New-Players)
 * [Abilities, Feats, and Skills](https://github.com/b5635/the-frozen-north/wiki/Abilities,-Feats,-and-Skills)
 * [Loot](https://github.com/b5635/the-frozen-north/wiki/Loot)
