@@ -10,4 +10,4 @@ The server is hosted 24/7. Look for "The Frozen North" in the server column.
 
 If that's not enough to sell you on the server, check out the [features](https://github.com/b5635/the-frozen-north/wiki/Features) - it's far more descriptive.
 
-For any questions, please feel free to join the [discord](https://discord.gg/qKqRUDZ).
+For any questions, please feel free to join the [discord](https://discord.gg/qKqRUDZ) and ask.
