@@ -11,10 +11,9 @@ If you want to whitelist public DM cd keys, add your own Discord webhook, and/or
 
 The entirety of the server folder and the override have gitignore rules to make sure these secrets are never committed. **Obviously, if you plan on committing this to an online repo, make double sure that these secrets aren't exposed.**
 ### Running the Development Server
-Run `run_server_dev.bat` to start the server. 
+Run `win_run_server_dev.bat` to start the server. 
 
 ### Running the Production Server
-**Make sure you have executed** `run_server_dev_seed.bat` **at least once before running the following .bat file.**
 
 Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
 
@@ -87,6 +86,6 @@ If all goes well, connecting to Grafana can be done by connecting to `https://<y
 
 ### Conclusion
 
-Finally, execute `run_server.bat` to start the docker instance for the server. It will automatically build the module, copy the appropriate files and run the server.
+Finally, execute `win_run_server.bat` to start the docker instance for the server. It will automatically build the module, copy the appropriate files and run the server.
 
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
