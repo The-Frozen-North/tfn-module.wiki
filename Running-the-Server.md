@@ -6,17 +6,12 @@ This is assuming Windows 10.
 The scripts here assume docker-compose standalone. For Windows, this seemingly can be installed with the installer, but for Linux, see [here](https://docs.docker.com/compose/install/other/#install-compose-standalone).
 Simply running `sudo apt-get install docker-compose` apparently installs a version that is old and lacks the necessary functionality for these compose files.
 
-## Before Running the Server
-Make sure you that you have executed 'nasher_install.bat' to build the module before continuing.
-
 ### Developer Functionality and DM whitelisting
 If you want to whitelist public DM cd keys, add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/override` for production server functionality.
 
 The entirety of the server folder and the override have gitignore rules to make sure these secrets are never committed. **Obviously, if you plan on committing this to an online repo, make double sure that these secrets aren't exposed.**
 ### Running the Development Server
 Run `run_server_dev.bat` to start the server. 
-
-**Make sure you have executed** `run_server_dev_seed.bat` **at least once it or it will shut down.**
 
 ### Running the Production Server
 **Make sure you have executed** `run_server_dev_seed.bat` **at least once before running the following .bat file.**
