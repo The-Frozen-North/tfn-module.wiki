@@ -1,4 +1,4 @@
-Please note that I developed this using Windows 10, so the instructions and batch file will be for that.
+Please note that I developed this using Windows 10, so the instructions and batch file will be for that. Note that the screenshots may show "and the Wailing Death", but this has been re-named to TFN.
 
 ## Building
 
