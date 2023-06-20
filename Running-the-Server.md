@@ -23,53 +23,7 @@ NWN_PUBLICSERVER=1
 NWN_SERVERNAME=<NAME OF SERVER>
 ```
 
-Next, create a text file in `server` and call it `docker-compose.yml`. Add the following lines (pulled from the dev yml files):
-```
-version: "3.7"
-
-services:
-    tfn-server:
-        hostname: tfn_server
-        container_name: tfn_server
-        image:  nwnxee/unified:<REPLACE FROM docker-compose-dev.yml>
-        env_file:            
-            - ${PWD-.}/config/common.env
-            - ${PWD-.}/config/nwserver.env
-        restart: unless-stopped
-        stdin_open: true
-        tty: true
-        volumes:
-            - ${PWD-.}/logs:/nwn/run/logs.0
-            - ${PWD-.}/:/nwn/home
-            - ${PWD-.}/logs:/nwn/data/bin/linux-x86/logs.0
-        ports:
-            - "<PORT OF CHOICE>:<PORT OF CHOICE>/udp"
-   influxdb:
-        hostname: influxdb
-        image: influxdb:1.7
-        restart: unless-stopped
-        env_file: ${PWD-.}/config/influxdb.env
-        ports:
-        - '8086:8086/tcp'
-        - '8089:8089/udp'
-        volumes:
-        - influxdb:/var/lib/influxdb
-   grafana:
-        hostname: grafana
-        image: grafana/grafana:6.0.1
-        restart: unless-stopped
-        depends_on:
-        - influxdb
-        env_file: ${PWD-.}/config/grafana.env
-        ports:
-        - '3000:3000/tcp'
-        volumes:
-        - ./grafana-provisioning:/etc/grafana/provisioning
-        - grafana:/var/lib/grafana
-volumes:
-  influxdb:
-  grafana:
-```
+Next, create a text file in the `server` folder and call it `docker-compose.yml`. You can use [this file](https://github.com/b5635/the-frozen-north/blob/master/server/docker-compose-template.yml) as a template.
 
 ### InfluxDB/Grafana
 
