@@ -4,7 +4,7 @@ Please note that I developed this using Windows 10, so the instructions and batc
 
 **IMPORTANT: Do not run this before committing any changes you have made, as you may lose them!**
 
-Building the module is relatively simple - just run `nasher_install.bat`. This will be located in the root of your repository. You can access it in GitHub Desktop by going to `Repository > Show in Explorer`, or pressing `Control + Shift + F (Command + Shift + F on a Mac)`
+Building the module is relatively simple - just run `win_run_nasher_install.bat`. This will be located in the root of your repository. You can access it in GitHub Desktop by going to `Repository > Show in Explorer`, or pressing `Control + Shift + F (Command + Shift + F on a Mac)`
 
 ![](https://i.imgur.com/i6JimGa.png)
 
@@ -50,11 +50,11 @@ Next, setup your nasher environment variable:
 ![](https://i.imgur.com/ByZUdvM.png)
 
 ## Running the Toolset
-You should be able to see "and_the_Wailing_Death" when you run the toolset.
+You should be able to see "TFN" when you run the toolset.
 
 ![](https://i.imgur.com/maljHx6.png)
 
-If you do not see it, then try building the module by running `nasher_install.bat` and/or checking if your `-userdirectory` argument is pointing to your GitHub repository.
+If you do not see it, then try building the module by running `win_run_nasher_install.bat` and/or checking if your `-userdirectory` argument is pointing to your GitHub repository.
 
 **Make sure you always select the option "YES - open directory"**
 
