@@ -6,6 +6,9 @@ This is assuming Windows 10.
 The scripts here assume docker-compose standalone. For Windows, this seemingly can be installed with the installer, but for Linux, see [here](https://docs.docker.com/compose/install/other/#install-compose-standalone).
 Simply running `sudo apt-get install docker-compose` apparently installs a version that is old and lacks the necessary functionality for these compose files.
 
+### Edit Docker Compose
+Go to the `server` folder, make a copy of `docker-compose-template.yml` and re-name it to `docker-compose.yml`. Configure it as you wish.
+
 ### Developer Functionality and DM whitelisting
 If you want to whitelist public DM cd keys, add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/override` for production server functionality.
 
