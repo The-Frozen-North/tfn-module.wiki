@@ -15,7 +15,7 @@ Any significant class changes will be described here.
 * Quarterstaves and shurikens now count as monk weapons alongside kamas.
 
 ## Shadowdancers
-* Hide in Plain Sight has a cooldown of 10 seconds. [See here](https://github.com/b5635/the-frozen-north/wiki/Abilities,-Feats,-and-Skills#hide-in-plain-sight).
+* Hide in Plain Sight has a cooldown of 9 seconds.
 
 ## TODO:
 * Class summons are now good.
