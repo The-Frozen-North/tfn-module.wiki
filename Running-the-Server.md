@@ -10,7 +10,7 @@ Simply running `sudo apt-get install docker-compose` apparently installs a versi
 Go to the `server` folder, make a copy of `docker-compose-template.yml` and re-name it to `docker-compose.yml`. Configure it as you wish.
 
 ### Developer Functionality and DM whitelisting
-If you want to whitelist public DM cd keys, add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/override` for production server functionality.
+If you want to whitelist public DM cd keys, add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/env` for production server functionality.
 
 The entirety of the server folder and the override have gitignore rules to make sure these secrets are never committed. **Obviously, if you plan on committing this to an online repo, make double sure that these secrets aren't exposed.**
 ### Running the Development Server
