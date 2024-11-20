@@ -25,7 +25,11 @@ The entirety of the server folder and the override have gitignore rules to make 
 
 Run `win_run_server_dev.bat` to start the development server.
 
-The file changes mentioned below for the production server are not required, as the development server equivalents are verson controlled. The DM password is `tfndev`.
+The file changes mentioned below for the production server are not required, as the development server equivalents are verson controlled. The DM password is `tfndev`, and the default port is 5134.
+
+As this does not get added to master server list, you need to connect to it with direct connect:
+
+`127.0.0.1:5134`
 
 ### Running the Production Server
 
@@ -42,7 +46,7 @@ Next, create a text file in the `server` folder and call it `docker-compose.yml`
 To set the DM password, add under environment:
 ` NWN_DMPASSWORD=yourpasswordhere`
 
-Run `win_run_server.bat` to start the production server.
+Run `win_run_server.bat` to start the production server. This should appear on the master server's list and be joinable that way.
 
 ### InfluxDB/Grafana
 
@@ -58,5 +62,7 @@ If all goes well, connecting to Grafana can be done by connecting to `https://<y
 
 
 ### Conclusion
+
+The server can take a little while to start. Trying to connect to it before it is ready (2 minutes is likely sufficient) will either ask for a password or just time out.
 
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
