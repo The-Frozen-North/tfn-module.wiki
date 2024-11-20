@@ -6,19 +6,30 @@ This is assuming Windows 10.
 The scripts here assume docker-compose standalone. For Windows, this seemingly can be installed with the installer, but for Linux, see [here](https://docs.docker.com/compose/install/other/#install-compose-standalone).
 Simply running `sudo apt-get install docker-compose` apparently installs a version that is old and lacks the necessary functionality for these compose files.
 
-### Edit Docker Compose
-Go to the `server` folder, make a copy of `docker-compose-template.yml` and re-name it to `docker-compose.yml`. Configure it as you wish.
+There is support for both a development server (does not advertise on master server, features a lot of debugging text) and a live production server.
 
-### Developer Functionality and DM whitelisting
-If you want to whitelist public DM cd keys, add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/env` for production server functionality.
+If trying to host a server with the intention of connecting to it over the internet, experience suggests that restarting your PC after installing Docker and WSL may be a very good idea. Without doing this, multiple people have found their server is unable to connect to the master server for no discernible reason.
+
+### Developer Functionality (for both server types)
+If you want to add your own Discord webhook, and/or access developer functionality, edit [these 2das](https://github.com/b5635/the-frozen-north/tree/master/templates) and copy them to `override` for dev server functionality or `server/env` for production server functionality.
+
+The CDKeys filled in should be your [public CDKey](https://nwn.fandom.com/wiki/CD_key#Public_CD_key), not the entire thing.
+
+`env_dm.2da` is deprecated and no longer functions.
+
+Assigning yourself (or someone else) developer status lifts restrictions on the more dangerous actions in DM mode. If it is configured correctly, shortly after entering the server you should get a message about your public cdkey and a "development tool" added to your inventory which offers a few debugging functions.
 
 The entirety of the server folder and the override have gitignore rules to make sure these secrets are never committed. **Obviously, if you plan on committing this to an online repo, make double sure that these secrets aren't exposed.**
+
 ### Running the Development Server
-Run `win_run_server_dev.bat` to start the server. 
+
+Run `win_run_server_dev.bat` to start the development server.
+
+The file changes mentioned below for the production server are not required, as the development server equivalents are verson controlled. The DM password is `tfndev`.
 
 ### Running the Production Server
 
-Also, create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
+Create a text file in `server/config` and call it `nwserver.env`. Add these three lines below:
 
 ```
 NWN_PORT=<PORT OF CHOICE>
@@ -27,6 +38,11 @@ NWN_SERVERNAME=<NAME OF SERVER>
 ```
 
 Next, create a text file in the `server` folder and call it `docker-compose.yml`. You can use [this file](https://github.com/b5635/the-frozen-north/blob/master/server/docker-compose-template.yml) as a template.
+
+To set the DM password, add under environment:
+` NWN_DMPASSWORD=yourpasswordhere`
+
+Run `win_run_server.bat` to start the production server.
 
 ### InfluxDB/Grafana
 
@@ -42,7 +58,5 @@ If all goes well, connecting to Grafana can be done by connecting to `https://<y
 
 
 ### Conclusion
-
-Finally, execute `win_run_server.bat` to start the docker instance for the server. It will automatically build the module, copy the appropriate files and run the server.
 
 If you run into any issues, please hop into [Discord](https://discord.gg/qKqRUDZ) and I will help.
