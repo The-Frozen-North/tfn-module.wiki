@@ -6,7 +6,7 @@ Note that the screenshots may show "and the Wailing Death", but this has been re
 
 **IMPORTANT: Do not run this before committing any changes you have made, as you may lose them!**
 
-Building the module is relatively simple - just run `win_run_nasher_install.bat`. This will be located in the root of your repository. You can access it in GitHub Desktop by going to `Repository > Show in Explorer`, or pressing `Control + Shift + F (Command + Shift + F on a Mac)`
+Building the module is relatively simple - just run `win_nasher_install.bat`. This will be located in the root of your repository. You can access it in GitHub Desktop by going to `Repository > Show in Explorer`, or pressing `Control + Shift + F (Command + Shift + F on a Mac)`
 
 ![](https://i.imgur.com/i6JimGa.png)
 
