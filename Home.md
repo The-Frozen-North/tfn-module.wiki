@@ -1,4 +1,4 @@
-![](https://media.discordapp.net/attachments/589592256072253462/739640710130565160/TFN_Logo.png?width=443&height=443)
+![](https://the-frozen-north.github.io/images/logo-a1834863.png)
 
 Welcome to **The Frozen North** Wiki!
 
