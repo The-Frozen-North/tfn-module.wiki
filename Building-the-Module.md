@@ -10,7 +10,7 @@ Building the module is relatively simple - just run `win_run_nasher_install.bat`
 
 ![](https://i.imgur.com/i6JimGa.png)
 
-Running the `nasher_install.bat` will create the mod file which is located at `modules/TFN.mod` in the root of the repo that was cloned, as well as it's associated mod folder. 
+Running the `nasher_install.bat` will create the mod file which is located at `.build/modules/TFN.mod` in the root of the repo that was cloned, as well as it's associated mod folder. 
 
 **IMPORTANT: Do not run this before committing any changes you have made, as you may lose them!**
 
