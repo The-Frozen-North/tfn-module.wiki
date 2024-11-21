@@ -1,3 +1,5 @@
+If you're not interested in contributing, making a PR, etc. you can skip this section.
+
 This picks up from [Getting Started](https://github.com/b5635/the-frozen-north/wiki/Getting-Started) and [Building the Module](https://github.com/b5635/the-frozen-north/wiki/Building-the-Module). If you haven't read or followed the instructions in those pages, please do so before continuing.
 
 Also, please have a goal in mind when contributing. It can be something like adding placeables and decoration to the city core, revamping the roads of Neverwinter, your very own quest, etc. You can also get an idea of what to work on by taking a look at the [issues](https://github.com/b5635/the-frozen-north/issues).
