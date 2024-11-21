@@ -1,3 +1,5 @@
+TODO: Add a toggle for this
+
 The following actions are disabled for dungeon masters:
 
 * Changing Difficulty
