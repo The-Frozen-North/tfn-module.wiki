@@ -8,8 +8,8 @@ The adventures in this world are based around official content, mainly Neverwint
 
 The server is hosted 24/7. Look for "The Frozen North" in the server column.
 
-Or join via direct connect: qlippoth.dyndns.org:6034 OR 23.93.101.116:6034
+Or join via direct connect: `qlippoth.dyndns.org:6034 OR 23.93.101.116:6034`
 
-If that's not enough to sell you on the server, check out the [features](https://github.com/b5635/the-frozen-north/wiki/Features) - it's far more descriptive.
+For gameplay information, please check out the [official website](https://the-frozen-north.github.io).
 
 For any questions, please feel free to join the [discord](https://discord.gg/qKqRUDZ) and ask.
