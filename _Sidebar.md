@@ -1,12 +1,3 @@
-### Player's Guide
-* [Features](https://github.com/b5635/the-frozen-north/wiki/Features)
-* [Server Rules](https://github.com/b5635/the-frozen-north/wiki/Server-Rules)
-* [New Players and Useful Information](https://github.com/b5635/the-frozen-north/wiki/New-Players)
-* [Abilities, Feats, and Skills](https://github.com/b5635/the-frozen-north/wiki/Abilities,-Feats,-and-Skills)
-* [Loot](https://github.com/b5635/the-frozen-north/wiki/Loot)
-* [Class Changes](https://github.com/b5635/the-frozen-north/wiki/Class-Changes)
-* [Spell Changes](https://github.com/b5635/the-frozen-north/wiki/Spell-Changes)
-
 ### Dungeon Master's Guide
 * [Disabled Actions](https://github.com/b5635/the-frozen-north/wiki/Disabled-Actions)
 * [Creating Creatures](https://github.com/b5635/the-frozen-north/wiki/Creating-Creatures)
