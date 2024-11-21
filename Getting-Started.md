@@ -2,9 +2,9 @@ Hello, and thank you for your interest in The Frozen North! If you would like to
 
 If you're not interested in contributing and you just want to build the module, just [clone the repo](https://github.com/The-Frozen-North/tfn-module/archive/refs/heads/master.zip) and head to the [build section](https://github.com/b5635/the-frozen-north/wiki/Building-the-Module)!
 
-The following is a guide without using any sort of CLI on a Windows 10 envirornment. If you already know how to use git from command line and wish to do it that way then this guide may not be for you.
+The following is a guide without using any sort of CLI on a Windows 10 environment. If you already know how to use git from command line and wish to do it that way then this guide may not be for you.
 
-## Requirements
+## Requirements for Contributors
 Before we get started, we need a place (GitHub) for us to collaborate in as well as a few tools for module development. The following is needed for that to happen:
 
 * [A GitHub account](https://github.com/join)
